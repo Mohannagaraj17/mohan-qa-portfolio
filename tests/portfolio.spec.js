@@ -18,7 +18,7 @@ test.describe('Mohan QA Portfolio E2E', () => {
     await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(1);
     await expect(page.getByRole('heading', { name: /AI & LLM Application Testing/i })).toBeVisible();
 
-    await page.getByRole('tab', { name: 'All' }).click();
+    await page.getByRole('tab', { name: 'All', exact: true }).click();
     await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(5);
   });
 
