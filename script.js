@@ -5,6 +5,15 @@ function setupFilters(buttonAttr, cardSelector, matchFn) {
 
   function activateButton(btn) {
     const value = btn.getAttribute(buttonAttr);
+    const grid = cards[0]?.parentElement;
+    if (grid && grid.id === 'skillsGrid' && window.innerWidth > 640) {
+      if (value === 'all') {
+        grid.style.minHeight = '';
+      } else if (!grid.style.minHeight && grid.offsetHeight > 0) {
+        grid.style.minHeight = `${grid.offsetHeight}px`;
+      }
+    }
+
     buttons.forEach((b) => {
       const isActive = b === btn;
       b.classList.toggle('active', isActive);
@@ -220,4 +229,20 @@ if (typeof IntersectionObserver !== 'undefined') {
   );
 
   revealTargets.forEach((el) => observer.observe(el));
+
+  const skillsSection = document.getElementById('skills');
+  if (skillsSection) {
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            skillsSection.classList.add('is-inview');
+            sectionObserver.unobserve(skillsSection);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '60px 0px' }
+    );
+    sectionObserver.observe(skillsSection);
+  }
 }

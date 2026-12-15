@@ -20,6 +20,8 @@ test.describe('Mohan QA Portfolio E2E', () => {
 
   test('filters skill cards by category and supports keyboard navigation', async ({ page }) => {
     await page.goto('/');
+    await page.locator('#skills').scrollIntoViewIfNeeded();
+    await expect(page.locator('#skills')).toHaveClass(/is-inview/);
 
     await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(8);
     await page.getByRole('tab', { name: 'Security' }).click();
