@@ -18,10 +18,18 @@ test.describe('Mohan QA Portfolio E2E', () => {
     expect(pdfRes.headers()['content-type']).toContain('application/pdf');
   });
 
-  test('filters skill cards by category', async ({ page }) => {
+  test('filters skill cards by category and supports keyboard navigation', async ({ page }) => {
     await page.goto('/');
 
     await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(8);
+    await page.getByRole('tab', { name: 'Security' }).click();
+    await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(1);
+    await expect(page.getByRole('heading', { name: 'Security', exact: true })).toBeVisible();
+
+    await page.keyboard.press('ArrowRight');
+    await expect(page.getByRole('tab', { name: 'Database' })).toBeFocused();
+    await expect(page.getByRole('heading', { name: 'Database', exact: true })).toBeVisible();
+
     await page.getByRole('tab', { name: 'AI Testing' }).click();
     await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(1);
     await expect(page.getByRole('heading', { name: 'AI Testing', exact: true })).toBeVisible();

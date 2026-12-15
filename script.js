@@ -1,21 +1,43 @@
-// Filterable Skill & Project Cards
+// Filterable Skill & Project Cards (with ARIA keyboard navigation)
 function setupFilters(buttonAttr, cardSelector, matchFn) {
   const buttons = Array.from(document.querySelectorAll(`[${buttonAttr}]`));
   const cards = Array.from(document.querySelectorAll(cardSelector));
 
-  buttons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const value = btn.getAttribute(buttonAttr);
-      buttons.forEach((b) => {
-        const isActive = b === btn;
-        b.classList.toggle('active', isActive);
-        b.setAttribute('aria-selected', String(isActive));
-      });
+  function activateButton(btn) {
+    const value = btn.getAttribute(buttonAttr);
+    buttons.forEach((b) => {
+      const isActive = b === btn;
+      b.classList.toggle('active', isActive);
+      b.setAttribute('aria-selected', String(isActive));
+      b.setAttribute('tabindex', isActive ? '0' : '-1');
+    });
 
-      cards.forEach((card) => {
-        const visible = value === 'all' || matchFn(card, value);
-        card.classList.toggle('hidden', !visible);
-      });
+    cards.forEach((card) => {
+      const visible = value === 'all' || matchFn(card, value);
+      card.classList.toggle('hidden', !visible);
+      if (visible) {
+        card.classList.remove('is-entering');
+        void card.offsetWidth;
+        card.classList.add('is-entering');
+      }
+    });
+  }
+
+  buttons.forEach((btn, idx) => {
+    btn.setAttribute('tabindex', btn.classList.contains('active') ? '0' : '-1');
+    btn.addEventListener('click', () => activateButton(btn));
+    btn.addEventListener('keydown', (e) => {
+      let nextIdx = null;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % buttons.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + buttons.length) % buttons.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = buttons.length - 1;
+
+      if (nextIdx !== null) {
+        e.preventDefault();
+        buttons[nextIdx].focus();
+        activateButton(buttons[nextIdx]);
+      }
     });
   });
 }
