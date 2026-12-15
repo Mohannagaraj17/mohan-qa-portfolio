@@ -30,6 +30,7 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     <div class="container nav-inner">
       <a class="brand" href="#top" aria-label="Mohan Nagaraj Home">
         <span class="brand-badge">MN</span>
@@ -118,22 +119,22 @@
     </section>
 
     <!-- Highlights Strip -->
-    <section class="metrics-strip" aria-label="Career Highlights">
+    <section class="metrics-strip" id="statsDashboard" aria-label="Career Highlights">
       <div class="container metrics-grid">
         <div class="metric-item">
-          <span class="metric-value">1.3+ Yrs</span>
+          <span class="metric-value"><span data-count-to="1.3" data-decimals="1">1.3</span>+ Yrs</span>
           <span class="metric-label">Dedicated QA Experience</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">2+ Yrs</span>
+          <span class="metric-value"><span data-count-to="2" data-decimals="0">2</span>+ Yrs</span>
           <span class="metric-label">Overall Technical Experience</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">4 Pro · 1 OSS</span>
+          <span class="metric-value"><span data-count-to="4" data-decimals="0">4</span> Pro · <span data-count-to="1" data-decimals="0">1</span> OSS</span>
           <span class="metric-label">Verified Projects Shipped</span>
         </div>
         <div class="metric-item">
-          <span class="metric-value">8 Certs</span>
+          <span class="metric-value"><span data-count-to="8" data-decimals="0">8</span> Certs</span>
           <span class="metric-label">TestAutomationU, Hugging Face &amp; More</span>
         </div>
       </div>
@@ -387,6 +388,27 @@
                 </div>
               </div>
 
+              <div class="project-preview" aria-label="Sanitized PowerConnect AI QA architecture flow preview">
+                <svg viewBox="0 0 420 96" role="img" aria-label="Voice AI, Agentic AI, Enterprise API, and Security QA validation flow">
+                  <rect x="1" y="1" width="418" height="94" rx="8" fill="#091120" stroke="#1e3a5f"/>
+                  <rect x="14" y="20" width="84" height="56" rx="7" fill="#10203a" stroke="#38bdf8"/>
+                  <text x="56" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Voice &amp; Chat</text>
+                  <text x="56" y="59" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="monospace">Intent + LLM</text>
+                  <line x1="98" y1="48" x2="120" y2="48" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="120" y="20" width="90" height="56" rx="7" fill="#10203a" stroke="#3b82f6"/>
+                  <text x="165" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Agentic Flow</text>
+                  <text x="165" y="59" text-anchor="middle" fill="#60a5fa" font-size="8" font-family="monospace">Dispatcher 360</text>
+                  <line x1="210" y1="48" x2="232" y2="48" stroke="#3b82f6" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="232" y="20" width="88" height="56" rx="7" fill="#10203a" stroke="#34d399"/>
+                  <text x="276" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">ERP / APIs</text>
+                  <text x="276" y="59" text-anchor="middle" fill="#34d399" font-size="8" font-family="monospace">SAP · Oracle · AUS</text>
+                  <line x1="320" y1="48" x2="340" y2="48" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="340" y="20" width="66" height="56" rx="7" fill="#141834" stroke="#c084fc"/>
+                  <text x="373" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">QA Gate</text>
+                  <text x="373" y="59" text-anchor="middle" fill="#c084fc" font-size="8" font-family="monospace">CI + Burp</text>
+                </svg>
+              </div>
+
               <div class="impact-callout">
                 <span class="impact-metric">5 Enterprise Integrations + AI/LLM Suite</span>
                 <span class="impact-detail">Voice AI, Agentic AI, AI Assistant &amp; External Chatbot validation</span>
@@ -437,6 +459,27 @@
                   <span class="project-badge">Node.js Tooling</span>
                   <span class="flagship-badge">Flagship</span>
                 </div>
+              </div>
+
+              <div class="project-preview" aria-label="Software Tester Job-Finder Agent pipeline preview">
+                <svg viewBox="0 0 420 96" role="img" aria-label="Job-Finder Agent scraping, Playwright, 8 of 8 unit tests, and email digest pipeline">
+                  <rect x="1" y="1" width="418" height="94" rx="8" fill="#091120" stroke="#1e3a5f"/>
+                  <rect x="14" y="20" width="84" height="56" rx="7" fill="#10203a" stroke="#38bdf8"/>
+                  <text x="56" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Playwright</text>
+                  <text x="56" y="59" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="monospace">Job Scrapers</text>
+                  <line x1="98" y1="48" x2="120" y2="48" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="120" y="20" width="90" height="56" rx="7" fill="#10203a" stroke="#3b82f6"/>
+                  <text x="165" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Dedupe Engine</text>
+                  <text x="165" y="59" text-anchor="middle" fill="#60a5fa" font-size="8" font-family="monospace">QA Role Filter</text>
+                  <line x1="210" y1="48" x2="232" y2="48" stroke="#3b82f6" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="232" y="20" width="88" height="56" rx="7" fill="#10203a" stroke="#34d399"/>
+                  <text x="276" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">node:test CI</text>
+                  <text x="276" y="59" text-anchor="middle" fill="#34d399" font-size="8" font-family="monospace">8 / 8 Passing</text>
+                  <line x1="320" y1="48" x2="340" y2="48" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="340" y="20" width="66" height="56" rx="7" fill="#141834" stroke="#c084fc"/>
+                  <text x="373" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Cron Mail</text>
+                  <text x="373" y="59" text-anchor="middle" fill="#c084fc" font-size="8" font-family="monospace">Daily Run</text>
+                </svg>
               </div>
 
               <div class="impact-callout">
@@ -684,10 +727,39 @@
             </div>
           </div>
 
-          <div class="report-preview">
+          <div class="report-preview report-dashboard">
             <div class="report-head">
-              <h3>Sanitized TestNG Execution Report Preview</h3>
-              <span class="report-status pass">BUILD &amp; REGRESSION PATTERN</span>
+              <div>
+                <span class="report-kicker">VERIFIED EXECUTION TELEMETRY</span>
+                <h3>Automation Execution Report Dashboard</h3>
+              </div>
+              <span class="report-status pass">CI &amp; SUITE VERIFIED</span>
+            </div>
+            <div class="report-suite-bars" aria-label="Verified test suite summaries">
+              <div class="suite-bar-card">
+                <div class="suite-bar-top">
+                  <strong>Portfolio Node &amp; Playwright CI</strong>
+                  <span class="suite-badge pass">DOM + E2E Gate</span>
+                </div>
+                <div class="suite-track"><span class="suite-fill" style="--fill: 100%"></span></div>
+                <p>4/4 <code>node:test</code> checks + Playwright Chromium checks (375px mobile overflow, PDF download, filters, theme).</p>
+              </div>
+              <div class="suite-bar-card">
+                <div class="suite-bar-top">
+                  <strong>Software Tester Job-Finder Agent</strong>
+                  <span class="suite-badge pass">8 / 8 Unit Checks</span>
+                </div>
+                <div class="suite-track"><span class="suite-fill" style="--fill: 100%"></span></div>
+                <p>Automated Node.js test runner + Playwright scraping pipeline with deduplication &amp; scheduled runs.</p>
+              </div>
+              <div class="suite-bar-card">
+                <div class="suite-bar-top">
+                  <strong>My Cookie Family Regression Suite</strong>
+                  <span class="suite-badge info">100+ Test Cases</span>
+                </div>
+                <div class="suite-track"><span class="suite-fill" style="--fill: 88%"></span></div>
+                <p>Selenium WebDriver + TestNG POM smoke &amp; regression profiles with SoftAssert &amp; failure screenshots (~25% effort saved).</p>
+              </div>
             </div>
             <div class="report-grid">
               <div class="report-box">

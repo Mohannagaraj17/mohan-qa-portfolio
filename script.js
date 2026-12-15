@@ -205,15 +205,87 @@ document.querySelectorAll('.copy-btn').forEach((btn) => {
   });
 });
 
-// Subtle scroll-reveal animations for section cards
+// Scroll progress bar & subtle scroll-reveal / counter animations
+const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const scrollProgressBar = document.getElementById('scrollProgress');
+
+if (scrollProgressBar) {
+  let progressTicking = false;
+  const updateScrollProgress = () => {
+    const doc = document.documentElement;
+    const maxScroll = doc.scrollHeight - window.innerHeight;
+    const ratio = maxScroll > 0 ? Math.min(Math.max(window.scrollY / maxScroll, 0), 1) : 0;
+    scrollProgressBar.style.width = `${(ratio * 100).toFixed(2)}%`;
+    progressTicking = false;
+  };
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (!progressTicking) {
+        progressTicking = true;
+        window.requestAnimationFrame(updateScrollProgress);
+      }
+    },
+    { passive: true }
+  );
+  updateScrollProgress();
+}
+
+// Re-stagger visible project cards on filter click
+document.querySelectorAll('[data-project-filter]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    let idx = 0;
+    document.querySelectorAll('#projectsGrid .project-card').forEach((card) => {
+      card.classList.remove('is-entering');
+      if (!card.classList.contains('hidden')) {
+        card.style.setProperty('--stagger', String(idx % 6));
+        idx += 1;
+        void card.offsetWidth;
+        card.classList.add('is-entering');
+      }
+    });
+  });
+});
+
+// Animated metric counters when stats dashboard enters viewport
+const statsDashboard = document.getElementById('statsDashboard');
+const runMetricCounters = () => {
+  if (!statsDashboard || statsDashboard.dataset.counted === 'true') return;
+  statsDashboard.dataset.counted = 'true';
+  if (reducedMotion || typeof window.requestAnimationFrame !== 'function') return;
+
+  statsDashboard.querySelectorAll('[data-count-to]').forEach((el) => {
+    const target = Number.parseFloat(el.dataset.countTo || '0');
+    const decimals = Number.parseInt(el.dataset.decimals || '0', 10);
+    if (!Number.isFinite(target) || target <= 0) return;
+
+    const start = performance.now();
+    const duration = 700;
+    const tick = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - (1 - progress) ** 3;
+      el.textContent = (target * eased).toFixed(decimals);
+      if (progress < 1) {
+        window.requestAnimationFrame(tick);
+      } else {
+        el.textContent = target.toFixed(decimals);
+      }
+    };
+    window.requestAnimationFrame(tick);
+  });
+};
+
+// Scroll-reveal animations for section cards & report dashboard
 if (typeof IntersectionObserver !== 'undefined') {
   const revealTargets = document.querySelectorAll(
-    '.skill-card, .project-card, .panel-card, .repo-card, .timeline-card, .cert-card'
+    '.skill-card, .project-card, .panel-card, .repo-card, .timeline-card, .cert-card, .report-dashboard'
   );
-  revealTargets.forEach((el, i) => {
-    if (el.classList.contains('skill-card')) {
-      el.style.setProperty('--stagger', String(i % 8));
-    }
+  const groupCounters = new Map();
+  revealTargets.forEach((el) => {
+    const key = el.parentElement ? el.parentElement.id || el.className : el.className;
+    const index = groupCounters.get(key) || 0;
+    el.style.setProperty('--stagger', String(index % 8));
+    groupCounters.set(key, index + 1);
   });
 
   const observer = new IntersectionObserver(
@@ -229,6 +301,21 @@ if (typeof IntersectionObserver !== 'undefined') {
   );
 
   revealTargets.forEach((el) => observer.observe(el));
+
+  if (statsDashboard) {
+    const statsObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            runMetricCounters();
+            statsObserver.unobserve(statsDashboard);
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+    statsObserver.observe(statsDashboard);
+  }
 
   const skillsSection = document.getElementById('skills');
   if (skillsSection) {

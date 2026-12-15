@@ -13,6 +13,10 @@ html[data-theme="dark"] {
   --cyan: #38bdf8;
   --cyan-ink: #07101f;
   --cyan-dim: rgba(56, 189, 248, 0.14);
+  --blue: #3b82f6;
+  --blue-dim: rgba(59, 130, 246, 0.16);
+  --glass-bg: rgba(22, 34, 53, 0.72);
+  --glass-border: rgba(56, 189, 248, 0.24);
   --emerald: #34d399;
   --emerald-ink: #052e16;
   --emerald-dim: rgba(52, 211, 153, 0.14);
@@ -102,8 +106,22 @@ button:focus-visible {
   top: 0;
   z-index: 100;
   background: var(--header-bg);
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
+}
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2.5px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--cyan), var(--blue), var(--emerald));
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.65);
+  z-index: 5;
+  pointer-events: none;
+  transition: width 60ms linear;
 }
 
 .nav-inner {
@@ -351,8 +369,13 @@ h1 {
 }
 
 .btn-primary {
-  background: var(--cyan);
-  color: var(--cyan-ink);
+  background: linear-gradient(135deg, var(--cyan), var(--blue));
+  color: #f8fafc;
+  box-shadow: 0 8px 22px -8px rgba(56, 189, 248, 0.55);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 12px 26px -6px rgba(56, 189, 248, 0.68);
 }
 
 .btn-emerald {
@@ -379,12 +402,37 @@ h1 {
 /* Terminal Card */
 .hero-card {
   min-width: 0;
-  background: #0d1627;
-  border: 1px solid var(--border);
+  background: rgba(13, 22, 39, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(56, 189, 248, 0.28);
   border-radius: var(--radius);
-  box-shadow: var(--shadow);
+  box-shadow: 0 22px 48px -18px rgba(2, 6, 23, 0.72), 0 0 32px -16px rgba(56, 189, 248, 0.35);
   overflow: hidden;
   color: #f8fafc;
+  animation: heroFadeSlide 0.56s cubic-bezier(0.22, 1, 0.36, 1) 0.14s both;
+}
+
+.hero-content > * {
+  animation: heroFadeSlide 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-content > *:nth-child(1) { animation-delay: 0.02s; }
+.hero-content > *:nth-child(2) { animation-delay: 0.08s; }
+.hero-content > *:nth-child(3) { animation-delay: 0.14s; }
+.hero-content > *:nth-child(4) { animation-delay: 0.2s; }
+.hero-content > *:nth-child(5) { animation-delay: 0.26s; }
+.hero-content > *:nth-child(6) { animation-delay: 0.32s; }
+
+@keyframes heroFadeSlide {
+  from {
+    opacity: 0.05;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .card-header-bar {
@@ -955,12 +1003,156 @@ html[data-theme="light"] .skills-orb {
 .repo-card,
 .cert-card,
 .timeline-card {
+  position: relative;
   min-width: 0;
-  background: var(--surface);
+  background: var(--glass-bg, var(--surface));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
-  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 300ms ease,
+    box-shadow 300ms ease,
+    background 300ms ease;
+}
+
+.project-card::after,
+.repo-card::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(125deg, rgba(56, 189, 248, 0.85), rgba(59, 130, 246, 0.85), rgba(52, 211, 153, 0.55));
+  background-size: 200% 200%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+
+.project-card:hover::after,
+.project-card:focus-within::after,
+.repo-card:hover::after,
+.repo-card:focus-within::after {
+  opacity: 1;
+  animation: gradientBorderFlow 3s linear infinite;
+}
+
+.project-card.is-entering {
+  animation: skillCardFade 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--stagger, 0) * 55ms);
+}
+
+.project-preview {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  background: #091120;
+}
+
+.project-preview svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.report-dashboard {
+  background: var(--glass-bg, var(--surface));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.report-kicker {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  margin-bottom: 3px;
+}
+
+.report-suite-bars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.suite-bar-card {
+  padding: 13px 14px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.suite-bar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.suite-bar-top strong {
+  font-size: 0.87rem;
+  color: var(--text);
+}
+
+.suite-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.suite-badge.pass {
+  background: var(--emerald-dim);
+  color: var(--emerald);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+}
+
+.suite-badge.info {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+}
+
+.suite-track {
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  overflow: hidden;
+}
+
+.suite-fill {
+  display: block;
+  height: 100%;
+  width: var(--fill, 100%);
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--cyan), var(--blue));
+  transform-origin: left;
+  animation: barReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes barReveal {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.suite-bar-card p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-body);
+  line-height: 1.45;
 }
 
 .project-card h3,
@@ -1007,8 +1199,11 @@ html[data-theme="light"] .skills-orb {
 
 .project-card:hover,
 .repo-card:hover,
-.cert-card:hover {
-  border-color: rgba(56, 189, 248, 0.45);
+.cert-card:hover,
+.timeline-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow: 0 18px 36px -14px rgba(56, 189, 248, 0.24), 0 0 0 1px rgba(59, 130, 246, 0.2);
 }
 
 .project-card.is-flagship {
@@ -1812,6 +2007,48 @@ html[data-theme="light"] .skills-orb {
   }
 }
 
+.metric-item {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.metric-item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(56, 189, 248, 0.42);
+  box-shadow: 0 12px 28px -14px rgba(56, 189, 248, 0.35);
+}
+
+.metric-value {
+  font-variant-numeric: tabular-nums;
+}
+
+.contact-box {
+  background: var(--glass-bg, var(--surface));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+html[data-theme="light"] {
+  --blue: #2563eb;
+  --blue-dim: rgba(37, 99, 235, 0.12);
+  --glass-bg: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(2, 132, 199, 0.24);
+}
+
+html[data-theme="dark"] body,
+:root body {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
+html[data-theme="light"] body {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 52px 52px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1827,7 +2064,18 @@ html[data-theme="light"] .skills-orb {
   .skills-orb,
   .skills-heading-wrap,
   .skills-title-underline,
+  .hero-content > *,
+  .hero-card,
+  .scroll-progress,
+  .metric-item,
   .project-card,
+  .project-card::after,
+  .project-card.is-entering,
+  .repo-card,
+  .repo-card::after,
+  .cert-card,
+  .timeline-card,
+  .suite-fill,
   .notes-toggle,
   .toggle-chevron,
   .cert-thumb-btn img,

@@ -56,3 +56,15 @@ test('assets reference valid local files and contain no placeholder tokens', () 
   assert.ok(js.includes('data-api-tab'));
   assert.equal(/\[placeholder\]|TODO|Lorem ipsum/i.test(html), false);
 });
+
+test('futuristic SDET dashboard elements and reduced-motion rules are wired', () => {
+  const previews = html.match(/class="project-preview"/g) || [];
+  assert.equal(previews.length, 2);
+  assert.match(html, /id="scrollProgress"/);
+  assert.match(html, /id="statsDashboard"/);
+  assert.match(html, /class="report-preview report-dashboard"/);
+  assert.ok(css.includes('@media (prefers-reduced-motion: reduce)'));
+  assert.ok(css.includes('backdrop-filter: blur('));
+  assert.ok(js.includes('scrollProgressBar'));
+  assert.ok(js.includes('runMetricCounters'));
+});
