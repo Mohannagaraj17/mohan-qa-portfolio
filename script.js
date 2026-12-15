@@ -12,10 +12,12 @@ function setupFilters(buttonAttr, cardSelector, matchFn) {
       b.setAttribute('tabindex', isActive ? '0' : '-1');
     });
 
+    let visibleIdx = 0;
     cards.forEach((card) => {
       const visible = value === 'all' || matchFn(card, value);
       card.classList.toggle('hidden', !visible);
       if (visible) {
+        card.style.setProperty('--stagger', String(visibleIdx++));
         card.classList.remove('is-entering');
         void card.offsetWidth;
         card.classList.add('is-entering');
@@ -193,3 +195,29 @@ document.querySelectorAll('.copy-btn').forEach((btn) => {
     }
   });
 });
+
+// Subtle scroll-reveal animations for section cards
+if (typeof IntersectionObserver !== 'undefined') {
+  const revealTargets = document.querySelectorAll(
+    '.skill-card, .project-card, .panel-card, .repo-card, .timeline-card, .cert-card'
+  );
+  revealTargets.forEach((el, i) => {
+    if (el.classList.contains('skill-card')) {
+      el.style.setProperty('--stagger', String(i % 8));
+    }
+  });
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-in');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+  );
+
+  revealTargets.forEach((el) => observer.observe(el));
+}
