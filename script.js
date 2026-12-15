@@ -1,3 +1,4 @@
+// Filterable Skill & Project Cards
 function setupFilters(buttonAttr, cardSelector, matchFn) {
   const buttons = Array.from(document.querySelectorAll(`[${buttonAttr}]`));
   const cards = Array.from(document.querySelectorAll(cardSelector));
@@ -28,7 +29,31 @@ setupFilters('data-project-filter', '#projectsGrid .project-card', (card, value)
   return categories.includes(value);
 });
 
-// Expandable QA & Architecture Notes drawers inside project cards
+// Tabbed Showcases (Automation & API)
+function setupTabs(tabAttr, panelAttr) {
+  const tabs = Array.from(document.querySelectorAll(`[${tabAttr}]`));
+  const panels = Array.from(document.querySelectorAll(`[${panelAttr}]`));
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const target = tab.getAttribute(tabAttr);
+      tabs.forEach((t) => {
+        const isActive = t === tab;
+        t.classList.toggle('active', isActive);
+        t.setAttribute('aria-selected', String(isActive));
+      });
+      panels.forEach((panel) => {
+        const show = panel.getAttribute(panelAttr) === target;
+        panel.classList.toggle('hidden', !show);
+      });
+    });
+  });
+}
+
+setupTabs('data-showcase-tab', 'data-showcase-panel');
+setupTabs('data-api-tab', 'data-api-panel');
+
+// Expandable QA & Architecture Notes drawers
 document.querySelectorAll('.notes-toggle').forEach((toggle) => {
   toggle.addEventListener('click', () => {
     const targetId = toggle.getAttribute('aria-controls');
@@ -40,6 +65,43 @@ document.querySelectorAll('.notes-toggle').forEach((toggle) => {
     panel.hidden = expanded;
   });
 });
+
+// Dark / Light Theme Toggle
+const themeToggle = document.getElementById('themeToggle');
+const rootEl = document.documentElement;
+
+function applyTheme(theme) {
+  rootEl.setAttribute('data-theme', theme);
+  if (!themeToggle) return;
+  const icon = themeToggle.querySelector('.theme-icon');
+  const label = themeToggle.querySelector('.theme-label');
+  const isLight = theme === 'light';
+  if (icon) icon.textContent = isLight ? '🌙' : '☀';
+  if (label) label.textContent = isLight ? 'Dark' : 'Light';
+  themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+}
+
+const savedTheme = (() => {
+  try {
+    return localStorage.getItem('mohan-portfolio-theme');
+  } catch {
+    return null;
+  }
+})();
+applyTheme(savedTheme === 'light' ? 'light' : 'dark');
+
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    const current = rootEl.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    const next = current === 'light' ? 'dark' : 'light';
+    applyTheme(next);
+    try {
+      localStorage.setItem('mohan-portfolio-theme', next);
+    } catch {
+      // Ignore storage failures in restricted contexts
+    }
+  });
+}
 
 // Mobile navigation toggle
 const navToggle = document.getElementById('navToggle');
@@ -58,6 +120,37 @@ if (navToggle && primaryNav) {
     });
   });
 }
+
+// Certificate Lightbox Modal
+const certModal = document.getElementById('certModal');
+const certModalImg = document.getElementById('certModalImg');
+const certModalTitle = document.getElementById('certModalTitle');
+const certModalClose = document.getElementById('certModalClose');
+
+function closeCertModal() {
+  if (!certModal) return;
+  certModal.hidden = true;
+  if (certModalImg) certModalImg.src = '';
+}
+
+document.querySelectorAll('[data-cert-img]').forEach((trigger) => {
+  trigger.addEventListener('click', () => {
+    if (!certModal || !certModalImg || !certModalTitle) return;
+    certModalImg.src = trigger.getAttribute('data-cert-img') || '';
+    certModalImg.alt = trigger.getAttribute('data-cert-title') || 'Certificate';
+    certModalTitle.textContent = trigger.getAttribute('data-cert-title') || 'Certificate Preview';
+    certModal.hidden = false;
+    certModalClose?.focus();
+  });
+});
+
+certModalClose?.addEventListener('click', closeCertModal);
+certModal?.querySelector('[data-close-modal="true"]')?.addEventListener('click', closeCertModal);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && certModal && !certModal.hidden) {
+    closeCertModal();
+  }
+});
 
 // Copy-to-clipboard for recruiter convenience
 const copyToast = document.getElementById('copyToast');
