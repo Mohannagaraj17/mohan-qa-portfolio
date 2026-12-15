@@ -356,12 +356,15 @@
     </section>
 
     <!-- Projects Section -->
-    <section class="section section-alt" id="projects">
+    <section class="section section-alt projects-section" id="projects">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-tag">PROFESSIONAL &amp; PERSONAL WORK</p>
             <h2>QA &amp; Automation Projects</h2>
+            <p class="projects-lead">
+              Enterprise AI/ERP quality engineering, full-stack Selenium &amp; Playwright automation frameworks, API/security validation, and open-source SDET tooling.
+            </p>
           </div>
           <div class="filter-bar" role="tablist" aria-label="Filter projects">
             <button class="filter-btn active" type="button" data-project-filter="all" role="tab" aria-selected="true">All Projects <span class="tab-count" aria-hidden="true">5</span></button>
@@ -373,113 +376,155 @@
         </div>
 
         <div class="projects-grid" id="projectsGrid">
-          <!-- Professional Project 1 -->
-          <article class="project-card is-flagship" data-project-category="professional ai automation">
-            <div class="project-body">
-              <div class="project-header">
-                <div class="project-title-row">
-                  <h3>PowerConnect AI</h3>
-                  <span class="project-date">Dec 2025 – Dec 2026</span>
-                </div>
-                <div class="project-badges">
-                  <span class="scope-badge scope-pro">Professional · AIT</span>
-                  <span class="project-badge">AI &amp; Enterprise</span>
-                  <span class="flagship-badge">Flagship</span>
-                </div>
-              </div>
+          <!-- Featured Professional Project 1 -->
+          <article class="project-card is-flagship" data-featured="true" data-project-id="powerconnect-ai" data-project-category="professional ai automation">
+            <div class="featured-card-layout">
+              <div class="project-thumb-wrap project-thumb-featured" aria-label="Sanitized PowerConnect AI QA architecture illustration">
+                <span class="thumb-caption-pill">Sanitized Enterprise QA Architecture</span>
+                <svg viewBox="0 0 560 320" role="img" aria-label="PowerConnect AI Voice AI, Agentic AI, LLM Validation, Oracle/SAP/NorthStar/Jomar/AUS Integrations, and QA Security Flow">
+                  <defs>
+                    <linearGradient id="pcGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+                      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.06"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="0" y="0" width="560" height="320" fill="#070f1e"/>
+                  <rect x="14" y="14" width="532" height="292" rx="12" fill="url(#pcGlow)" stroke="#1d3557"/>
+                  <text x="30" y="42" fill="#38bdf8" font-size="11" font-weight="700" font-family="monospace">POWERCONNECT AI · END-TO-END QA ARCHITECTURE</text>
+                  <rect x="28" y="64" width="154" height="74" rx="10" fill="#0e1c34" stroke="#38bdf8" stroke-width="1.5"/>
+                  <text x="105" y="92" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui,sans-serif">Voice &amp; Agentic AI</text>
+                  <text x="105" y="112" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-family="monospace">Assistant &amp; Chatbot</text>
+                  <text x="105" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui,sans-serif">Reminder Calls + Flows</text>
 
-              <div class="project-preview" aria-label="Sanitized PowerConnect AI QA architecture flow preview">
-                <svg viewBox="0 0 420 96" role="img" aria-label="Voice AI, Agentic AI, Enterprise API, and Security QA validation flow">
-                  <rect x="1" y="1" width="418" height="94" rx="8" fill="#091120" stroke="#1e3a5f"/>
-                  <rect x="14" y="20" width="84" height="56" rx="7" fill="#10203a" stroke="#38bdf8"/>
-                  <text x="56" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Voice &amp; Chat</text>
-                  <text x="56" y="59" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="monospace">Intent + LLM</text>
-                  <line x1="98" y1="48" x2="120" y2="48" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="120" y="20" width="90" height="56" rx="7" fill="#10203a" stroke="#3b82f6"/>
-                  <text x="165" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Agentic Flow</text>
-                  <text x="165" y="59" text-anchor="middle" fill="#60a5fa" font-size="8" font-family="monospace">Dispatcher 360</text>
-                  <line x1="210" y1="48" x2="232" y2="48" stroke="#3b82f6" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="232" y="20" width="88" height="56" rx="7" fill="#10203a" stroke="#34d399"/>
-                  <text x="276" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">ERP / APIs</text>
-                  <text x="276" y="59" text-anchor="middle" fill="#34d399" font-size="8" font-family="monospace">SAP · Oracle · AUS</text>
-                  <line x1="320" y1="48" x2="340" y2="48" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="340" y="20" width="66" height="56" rx="7" fill="#141834" stroke="#c084fc"/>
-                  <text x="373" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">QA Gate</text>
-                  <text x="373" y="59" text-anchor="middle" fill="#c084fc" font-size="8" font-family="monospace">CI + Burp</text>
+                  <line x1="182" y1="101" x2="208" y2="101" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+
+                  <rect x="208" y="64" width="148" height="74" rx="10" fill="#0e1c34" stroke="#3b82f6" stroke-width="1.5"/>
+                  <text x="282" y="92" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui,sans-serif">LLM Validation</text>
+                  <text x="282" y="112" text-anchor="middle" fill="#60a5fa" font-size="10.5" font-family="monospace">Intent + Hallucination</text>
+                  <text x="282" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui,sans-serif">Dispatcher 360 Logic</text>
+
+                  <line x1="356" y1="101" x2="382" y2="101" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4 3"/>
+
+                  <rect x="382" y="64" width="148" height="74" rx="10" fill="#0e1c34" stroke="#34d399" stroke-width="1.5"/>
+                  <text x="456" y="92" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui,sans-serif">Enterprise ERPs</text>
+                  <text x="456" y="112" text-anchor="middle" fill="#34d399" font-size="10" font-family="monospace">Oracle · SAP · NorthStar</text>
+                  <text x="456" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="monospace">Jomar · AUS Integrations</text>
+
+                  <line x1="282" y1="138" x2="282" y2="174" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3"/>
+
+                  <rect x="28" y="176" width="244" height="106" rx="10" fill="#0b172c" stroke="#263f66"/>
+                  <text x="44" y="200" fill="#38bdf8" font-size="11" font-weight="700" font-family="monospace">AUTOMATION &amp; CI/CD LAYER</text>
+                  <text x="44" y="222" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• Selenium WebDriver (Java + TestNG)</text>
+                  <text x="44" y="242" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• Playwright (JavaScript E2E Suites)</text>
+                  <text x="44" y="262" fill="#94a3b8" font-size="11" font-family="system-ui,sans-serif">• Jenkins Pipeline Regression Gate</text>
+
+                  <rect x="286" y="176" width="244" height="106" rx="10" fill="#101830" stroke="#473366"/>
+                  <text x="302" y="200" fill="#c084fc" font-size="11" font-weight="700" font-family="monospace">API &amp; SECURITY VALIDATION</text>
+                  <text x="302" y="222" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• REST Assured &amp; Postman Collections</text>
+                  <text x="302" y="242" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• SOAP / REST Payload Contracts</text>
+                  <text x="302" y="262" fill="#94a3b8" font-size="11" font-family="system-ui,sans-serif">• Burp Suite Auth, SQLi, XSS, RBAC</text>
                 </svg>
               </div>
 
-              <div class="impact-callout">
-                <span class="impact-metric">5 Enterprise Integrations + AI/LLM Suite</span>
-                <span class="impact-detail">Voice AI, Agentic AI, AI Assistant &amp; External Chatbot validation</span>
-              </div>
+              <div class="featured-card-content">
+                <div class="project-header">
+                  <div class="project-badges">
+                    <span class="scope-badge scope-pro">Professional · AIT</span>
+                    <span class="project-badge">AI &amp; Enterprise</span>
+                    <span class="flagship-badge">Featured Project</span>
+                  </div>
+                  <div class="project-title-row">
+                    <h3>PowerConnect AI</h3>
+                    <span class="project-date">Dec 2025 – Dec 2026</span>
+                  </div>
+                </div>
 
-              <p class="project-summary">
-                End-to-end QA across Voice AI, Agentic AI, and enterprise integrations (Oracle, SAP, NorthStar, Jomar, AUS), combining LLM/intent checks with API and Burp Suite security validation.
-              </p>
+                <div class="impact-callout">
+                  <span class="impact-metric">5 Enterprise Integrations + Voice/Agentic AI Suite</span>
+                  <span class="impact-detail">Voice AI, Agentic AI, AI Assistant &amp; External Chatbot validation</span>
+                </div>
 
-              <div class="chip-list chip-list-subtle">
-                <span class="chip">Selenium</span>
-                <span class="chip">Playwright</span>
-                <span class="chip">REST Assured</span>
-                <span class="chip">Postman</span>
-                <span class="chip">Burp Suite</span>
-                <span class="chip">Jenkins</span>
-              </div>
-            </div>
+                <p class="project-summary">
+                  End-to-end quality engineering across Voice AI, Agentic AI, AI Assistant, and external chatbot workflows integrated with Oracle, SAP, NorthStar, Jomar, and AUS—combining LLM intent/response validation with Selenium, Playwright, API, and Burp Suite security testing.
+                </p>
 
-            <div class="project-footer">
-              <div class="project-actions">
-                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-power-connect">
-                  <span>QA &amp; Architecture Notes</span>
-                  <span class="toggle-chevron" aria-hidden="true">▾</span>
-                </button>
-                <a class="footer-link" href="#ai-security">View AI &amp; Security QA →</a>
-              </div>
-              <div class="project-notes" id="notes-power-connect" hidden>
-                <ul class="project-points">
-                  <li>Tested Voice AI, Agentic AI, AI Assistant, and external chatbot workflows for LLM response quality and intent-based accuracy.</li>
-                  <li>Validated enterprise workflows across Oracle, SAP, NorthStar, Jomar, and AUS systems, including AI-initiated reminder calls and Dispatcher 360.</li>
-                  <li>Automated regression suites using Selenium WebDriver (Java, TestNG) and Playwright (JavaScript) in Jenkins CI/CD; executed REST/SOAP API and Burp Suite security testing.</li>
+                <ul class="featured-highlights">
+                  <li><strong>Voice AI &amp; Agentic AI Testing:</strong> AI-initiated reminder calls, conversational routing, and Dispatcher 360 orchestration.</li>
+                  <li><strong>LLM Response Validation:</strong> Intent accuracy, response relevance, fallback behavior, and hallucination edge-case checks.</li>
+                  <li><strong>Enterprise Integrations:</strong> Cross-system workflow verification across Oracle, SAP, NorthStar, Jomar, and AUS connectors.</li>
                 </ul>
+
+                <div class="chip-list chip-list-subtle">
+                  <span class="chip">Selenium</span>
+                  <span class="chip">Playwright</span>
+                  <span class="chip">REST Assured</span>
+                  <span class="chip">Postman</span>
+                  <span class="chip">Burp Suite</span>
+                  <span class="chip">Jenkins</span>
+                </div>
+
+                <div class="project-footer">
+                  <div class="project-actions">
+                    <button class="details-btn" type="button" data-project-open="powerconnect-ai">
+                      <span>View Project Details</span>
+                      <span aria-hidden="true">↗</span>
+                    </button>
+                    <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-power-connect">
+                      <span>QA &amp; Architecture Notes</span>
+                      <span class="toggle-chevron" aria-hidden="true">▾</span>
+                    </button>
+                    <a class="footer-link" href="#ai-security">AI &amp; Security QA →</a>
+                  </div>
+                  <div class="project-notes" id="notes-power-connect" hidden>
+                    <ul class="project-points">
+                      <li>Tested Voice AI, Agentic AI, AI Assistant, and external chatbot workflows for LLM response quality and intent-based accuracy.</li>
+                      <li>Validated enterprise workflows across Oracle, SAP, NorthStar, Jomar, and AUS systems, including AI-initiated reminder calls and Dispatcher 360.</li>
+                      <li>Automated regression suites using Selenium WebDriver (Java, TestNG) and Playwright (JavaScript) in Jenkins CI/CD; executed REST/SOAP API and Burp Suite security testing.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
             </div>
           </article>
 
           <!-- Personal / Open-Source Project 2 -->
-          <article class="project-card is-flagship" data-project-category="personal automation">
+          <article class="project-card is-flagship" data-project-id="job-finder-agent" data-project-category="personal automation">
             <div class="project-body">
+              <div class="project-thumb-wrap" aria-label="Software Tester Job-Finder Agent architecture preview">
+                <span class="thumb-caption-pill">Open Source · GitHub</span>
+                <svg viewBox="0 0 420 156" role="img" aria-label="Job-Finder Agent multi-source API ingestion, Playwright scraping, deduplication, and 8 of 8 unit test validation">
+                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
+                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
+                  <text x="26" y="34" fill="#38bdf8" font-size="10" font-weight="700" font-family="monospace">SOFTWARE TESTER JOB-FINDER AGENT · PIPELINE</text>
+                  <rect x="24" y="48" width="84" height="54" rx="8" fill="#10203a" stroke="#38bdf8"/>
+                  <text x="66" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">Playwright</text>
+                  <text x="66" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">ATS + RSS</text>
+                  <line x1="108" y1="75" x2="124" y2="75" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="124" y="48" width="88" height="54" rx="8" fill="#10203a" stroke="#3b82f6"/>
+                  <text x="168" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">Match Engine</text>
+                  <text x="168" y="88" text-anchor="middle" fill="#60a5fa" font-size="8.5" font-family="monospace">Dedupe + Score</text>
+                  <line x1="212" y1="75" x2="228" y2="75" stroke="#3b82f6" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="228" y="48" width="84" height="54" rx="8" fill="#10203a" stroke="#34d399"/>
+                  <text x="270" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">node:test</text>
+                  <text x="270" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">8 / 8 Passed</text>
+                  <line x1="312" y1="75" x2="328" y2="75" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
+                  <rect x="328" y="48" width="68" height="54" rx="8" fill="#141834" stroke="#c084fc"/>
+                  <text x="362" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">Digest</text>
+                  <text x="362" y="88" text-anchor="middle" fill="#c084fc" font-size="8.5" font-family="monospace">Cron Mail</text>
+                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">Greenhouse · Lever · AshbyHQ · Boundary-aware QA keyword matcher</text>
+                </svg>
+              </div>
+
               <div class="project-header">
-                <div class="project-title-row">
-                  <h3>Software Tester Job-Finder Agent</h3>
-                  <span class="project-date">Dec 2026 – Present</span>
-                </div>
                 <div class="project-badges">
                   <span class="scope-badge scope-personal">Personal / Open Source</span>
                   <span class="project-badge">Node.js Tooling</span>
                   <span class="flagship-badge">Flagship</span>
                 </div>
-              </div>
-
-              <div class="project-preview" aria-label="Software Tester Job-Finder Agent pipeline preview">
-                <svg viewBox="0 0 420 96" role="img" aria-label="Job-Finder Agent scraping, Playwright, 8 of 8 unit tests, and email digest pipeline">
-                  <rect x="1" y="1" width="418" height="94" rx="8" fill="#091120" stroke="#1e3a5f"/>
-                  <rect x="14" y="20" width="84" height="56" rx="7" fill="#10203a" stroke="#38bdf8"/>
-                  <text x="56" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Playwright</text>
-                  <text x="56" y="59" text-anchor="middle" fill="#38bdf8" font-size="8" font-family="monospace">Job Scrapers</text>
-                  <line x1="98" y1="48" x2="120" y2="48" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="120" y="20" width="90" height="56" rx="7" fill="#10203a" stroke="#3b82f6"/>
-                  <text x="165" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Dedupe Engine</text>
-                  <text x="165" y="59" text-anchor="middle" fill="#60a5fa" font-size="8" font-family="monospace">QA Role Filter</text>
-                  <line x1="210" y1="48" x2="232" y2="48" stroke="#3b82f6" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="232" y="20" width="88" height="56" rx="7" fill="#10203a" stroke="#34d399"/>
-                  <text x="276" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">node:test CI</text>
-                  <text x="276" y="59" text-anchor="middle" fill="#34d399" font-size="8" font-family="monospace">8 / 8 Passing</text>
-                  <line x1="320" y1="48" x2="340" y2="48" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="340" y="20" width="66" height="56" rx="7" fill="#141834" stroke="#c084fc"/>
-                  <text x="373" y="44" text-anchor="middle" fill="#e2e8f0" font-size="9.5" font-weight="700" font-family="system-ui,sans-serif">Cron Mail</text>
-                  <text x="373" y="59" text-anchor="middle" fill="#c084fc" font-size="8" font-family="monospace">Daily Run</text>
-                </svg>
+                <div class="project-title-row">
+                  <h3>Software Tester Job-Finder Agent</h3>
+                  <span class="project-date">Dec 2026 – Present</span>
+                </div>
               </div>
 
               <div class="impact-callout">
@@ -488,7 +533,7 @@
               </div>
 
               <p class="project-summary">
-                Automated QA job discovery and resume-matching framework featuring multi-source API ingestion, optional Playwright browser scraping, and <code>node:test</code> validation.
+                Automated QA job discovery and resume-matching framework featuring multi-source JSON/RSS ingestion, optional Playwright browser scraping, and <code>node:test</code> validation.
               </p>
 
               <div class="chip-list chip-list-subtle">
@@ -502,6 +547,10 @@
 
             <div class="project-footer">
               <div class="project-actions">
+                <button class="details-btn" type="button" data-project-open="job-finder-agent">
+                  <span>View Details</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
                 <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-job-agent">
                   <span>QA &amp; Architecture Notes</span>
                   <span class="toggle-chevron" aria-hidden="true">▾</span>
@@ -519,16 +568,35 @@
           </article>
 
           <!-- Professional Project 3 -->
-          <article class="project-card" data-project-category="professional automation mobile">
+          <article class="project-card" data-project-id="my-cookie-family" data-project-category="professional automation mobile">
             <div class="project-body">
+              <div class="project-thumb-wrap" aria-label="My Cookie Family Selenium and Performance QA preview">
+                <span class="thumb-caption-pill">Web &amp; Mobile QA · POM</span>
+                <svg viewBox="0 0 420 156" role="img" aria-label="My Cookie Family 100 plus test cases, Selenium TestNG POM, Postman Swagger APIs, and JMeter load testing">
+                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
+                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
+                  <text x="26" y="34" fill="#34d399" font-size="10" font-weight="700" font-family="monospace">MY COOKIE FAMILY · TEST AUTOMATION MATRIX</text>
+                  <rect x="24" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#38bdf8"/>
+                  <text x="82" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Selenium POM</text>
+                  <text x="82" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">Java + TestNG</text>
+                  <rect x="152" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#3b82f6"/>
+                  <text x="210" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">API Validation</text>
+                  <text x="210" y="88" text-anchor="middle" fill="#60a5fa" font-size="8.5" font-family="monospace">Postman · Swagger</text>
+                  <rect x="280" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#34d399"/>
+                  <text x="338" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Performance</text>
+                  <text x="338" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">Apache JMeter</text>
+                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">100+ Test Cases · ~25% Manual Regression Effort Reduced · JIRA</text>
+                </svg>
+              </div>
+
               <div class="project-header">
-                <div class="project-title-row">
-                  <h3>My Cookie Family</h3>
-                  <span class="project-date">Sep 2025 – Nov 2025</span>
-                </div>
                 <div class="project-badges">
                   <span class="scope-badge scope-pro">Professional · AIT</span>
                   <span class="project-badge">Web &amp; Mobile QA</span>
+                </div>
+                <div class="project-title-row">
+                  <h3>My Cookie Family</h3>
+                  <span class="project-date">Sep 2025 – Nov 2025</span>
                 </div>
               </div>
 
@@ -553,6 +621,10 @@
 
             <div class="project-footer">
               <div class="project-actions">
+                <button class="details-btn" type="button" data-project-open="my-cookie-family">
+                  <span>View Details</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
                 <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-cookie-family">
                   <span>QA &amp; Architecture Notes</span>
                   <span class="toggle-chevron" aria-hidden="true">▾</span>
@@ -570,16 +642,35 @@
           </article>
 
           <!-- Professional Project 4 -->
-          <article class="project-card" data-project-category="professional mobile">
+          <article class="project-card" data-project-id="gear-giver" data-project-category="professional mobile">
             <div class="project-body">
+              <div class="project-thumb-wrap" aria-label="Gear Giver Mobile App End-to-End QA preview">
+                <span class="thumb-caption-pill">Mobile Application QA</span>
+                <svg viewBox="0 0 420 156" role="img" aria-label="Gear Giver mobile application functional, UI/UX, fee calculation, chat, and API validation flow">
+                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
+                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
+                  <text x="26" y="34" fill="#38bdf8" font-size="10" font-weight="700" font-family="monospace">GEAR GIVER · MOBILE E2E TEST COVERAGE</text>
+                  <rect x="24" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#38bdf8"/>
+                  <text x="82" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">App Flows</text>
+                  <text x="82" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">Donate · Search · Cart</text>
+                  <rect x="152" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#34d399"/>
+                  <text x="210" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Fee &amp; Checkout</text>
+                  <text x="210" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">Handling + Shipping</text>
+                  <rect x="280" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#c084fc"/>
+                  <text x="338" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Realtime Sync</text>
+                  <text x="338" y="88" text-anchor="middle" fill="#c084fc" font-size="8.5" font-family="monospace">Chat · Push · Postman</text>
+                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">Functional · UI/UX · Payment Validation · Cross-Device Verification</text>
+                </svg>
+              </div>
+
               <div class="project-header">
-                <div class="project-title-row">
-                  <h3>Gear Giver</h3>
-                  <span class="project-date">Oct 2025 – Dec 2025</span>
-                </div>
                 <div class="project-badges">
                   <span class="scope-badge scope-pro">Professional · AIT</span>
                   <span class="project-badge">Mobile App QA</span>
+                </div>
+                <div class="project-title-row">
+                  <h3>Gear Giver</h3>
+                  <span class="project-date">Oct 2025 – Dec 2025</span>
                 </div>
               </div>
 
@@ -603,6 +694,10 @@
 
             <div class="project-footer">
               <div class="project-actions">
+                <button class="details-btn" type="button" data-project-open="gear-giver">
+                  <span>View Details</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
                 <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-gear-giver">
                   <span>QA &amp; Architecture Notes</span>
                   <span class="toggle-chevron" aria-hidden="true">▾</span>
@@ -619,16 +714,35 @@
           </article>
 
           <!-- Professional Project 5 -->
-          <article class="project-card" data-project-category="professional automation">
+          <article class="project-card" data-project-id="design-workflow-utility" data-project-category="professional automation">
             <div class="project-body">
+              <div class="project-thumb-wrap" aria-label="Design Workflow Automation Utility pipeline preview">
+                <span class="thumb-caption-pill">Python CLI &amp; GUI Tooling</span>
+                <svg viewBox="0 0 420 156" role="img" aria-label="Python batch image processing, Pillow resizing, Tkinter GUI, and Adobe CLI integration improving efficiency by 30 percent">
+                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
+                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
+                  <text x="26" y="34" fill="#34d399" font-size="10" font-weight="700" font-family="monospace">DESIGN WORKFLOW AUTOMATION · PYTHON UTILITY</text>
+                  <rect x="24" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#38bdf8"/>
+                  <text x="82" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Batch Input</text>
+                  <text x="82" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">Tkinter Drag/Drop</text>
+                  <rect x="152" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#3b82f6"/>
+                  <text x="210" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Pillow Engine</text>
+                  <text x="210" y="88" text-anchor="middle" fill="#60a5fa" font-size="8.5" font-family="monospace">Resize &amp; Convert</text>
+                  <rect x="280" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#34d399"/>
+                  <text x="338" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Output Gain</text>
+                  <text x="338" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">+30% Efficiency</text>
+                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">Python CLI Automation · Batch Rename · Adobe Integration · Git</text>
+                </svg>
+              </div>
+
               <div class="project-header">
-                <div class="project-title-row">
-                  <h3>Design Workflow Automation Utility</h3>
-                  <span class="project-date">Sep 2024 – May 2025</span>
-                </div>
                 <div class="project-badges">
                   <span class="scope-badge scope-pro">Professional · Amman Graphics</span>
                   <span class="project-badge">Python Tooling</span>
+                </div>
+                <div class="project-title-row">
+                  <h3>Design Workflow Automation Utility</h3>
+                  <span class="project-date">Sep 2024 – May 2025</span>
                 </div>
               </div>
 
@@ -652,6 +766,10 @@
 
             <div class="project-footer">
               <div class="project-actions">
+                <button class="details-btn" type="button" data-project-open="design-workflow-utility">
+                  <span>View Details</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
                 <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-amman-tool">
                   <span>QA &amp; Architecture Notes</span>
                   <span class="toggle-chevron" aria-hidden="true">▾</span>
@@ -666,6 +784,73 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+
+      <!-- Interactive Project Details Modal -->
+      <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+        <div class="project-modal-backdrop" data-close-project-modal="true"></div>
+        <div class="project-modal-dialog" role="document">
+          <div class="project-modal-head">
+            <div class="project-modal-meta">
+              <div class="project-badges" id="projectModalBadges"></div>
+              <div class="project-modal-title-row">
+                <h3 id="projectModalTitle">Project Details</h3>
+                <span class="project-date" id="projectModalDate"></span>
+              </div>
+            </div>
+            <button class="project-modal-close" id="projectModalClose" type="button" aria-label="Close project details">✕</button>
+          </div>
+
+          <div class="project-modal-scroll">
+            <div class="project-modal-visual">
+              <div class="project-modal-preview" id="projectModalPreview"></div>
+              <div class="impact-callout modal-achievements-banner">
+                <span class="impact-metric" id="projectModalImpactTitle">Verified Scope</span>
+                <span class="impact-detail" id="projectModalAchievements"></span>
+              </div>
+            </div>
+
+            <div class="project-modal-grid">
+              <div class="modal-block">
+                <h4>Project Overview</h4>
+                <p id="projectModalOverview"></p>
+              </div>
+              <div class="modal-block">
+                <h4>My Role &amp; Responsibilities</h4>
+                <p id="projectModalRole"></p>
+              </div>
+              <div class="modal-block">
+                <h4>Testing Approach</h4>
+                <p id="projectModalApproach"></p>
+              </div>
+              <div class="modal-block">
+                <h4>Automation Framework</h4>
+                <p id="projectModalFramework"></p>
+              </div>
+              <div class="modal-block modal-block-wide">
+                <h4>Test Scenarios Covered</h4>
+                <ul class="modal-list" id="projectModalScenarios"></ul>
+              </div>
+              <div class="modal-block modal-block-wide">
+                <h4>Challenges &amp; Solutions</h4>
+                <p id="projectModalChallenges"></p>
+              </div>
+            </div>
+
+            <div class="modal-tech-wrap">
+              <h4>Technologies Used</h4>
+              <div class="chip-list" id="projectModalTech"></div>
+            </div>
+          </div>
+
+          <div class="project-modal-foot">
+            <span class="modal-privacy-note" id="projectModalPrivacyNote">Sanitized architecture view (proprietary client assets excluded).</span>
+            <div class="project-modal-links">
+              <a class="btn btn-secondary btn-sm" id="projectModalLink" href="#automation-showcase">Related Showcase →</a>
+              <button class="btn btn-primary btn-sm" type="button" data-close-project-modal="true">Close</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>

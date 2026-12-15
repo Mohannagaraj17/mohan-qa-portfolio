@@ -64,6 +64,13 @@ test.describe('Mohan QA Portfolio E2E', () => {
     await toggle.click();
     await expect(toggle).toHaveAttribute('aria-expanded', 'true');
     await expect(drawer).toBeVisible();
+
+    await page.getByRole('tab', { name: /All Projects/i }).click();
+    await page.getByRole('button', { name: /View Project Details/i }).click();
+    await expect(page.locator('#projectModal')).toBeVisible();
+    await expect(page.locator('#projectModalTitle')).toHaveText('PowerConnect AI');
+    await page.locator('#projectModalClose').click();
+    await expect(page.locator('#projectModal')).toBeHidden();
   });
 
   test('switches Automation and API showcase tabs', async ({ page }) => {
