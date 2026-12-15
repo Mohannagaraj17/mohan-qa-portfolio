@@ -28,6 +28,19 @@ setupFilters('data-project-filter', '#projectsGrid .project-card', (card, value)
   return categories.includes(value);
 });
 
+// Expandable QA & Architecture Notes drawers inside project cards
+document.querySelectorAll('.notes-toggle').forEach((toggle) => {
+  toggle.addEventListener('click', () => {
+    const targetId = toggle.getAttribute('aria-controls');
+    const panel = targetId ? document.getElementById(targetId) : null;
+    if (!panel) return;
+
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    panel.hidden = expanded;
+  });
+});
+
 // Mobile navigation toggle
 const navToggle = document.getElementById('navToggle');
 const primaryNav = document.getElementById('primaryNav');

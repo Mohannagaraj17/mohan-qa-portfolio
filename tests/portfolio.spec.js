@@ -22,13 +22,33 @@ test.describe('Mohan QA Portfolio E2E', () => {
     await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(5);
   });
 
-  test('filters project cards by tag', async ({ page }) => {
+  test('filters project cards by tag and highlights flagship cards', async ({ page }) => {
     await page.goto('/');
 
     await expect(page.locator('#projectsGrid .project-card:visible')).toHaveCount(5);
+    await expect(page.locator('#projectsGrid .project-card.is-flagship')).toHaveCount(2);
     await page.getByRole('tab', { name: 'Web & Mobile QA' }).click();
     await expect(page.locator('#projectsGrid .project-card:visible')).toHaveCount(2);
     await expect(page.getByRole('heading', { name: /Gear Giver/i })).toBeVisible();
+  });
+
+  test('toggles expandable QA & Architecture Notes drawer on project cards', async ({ page }) => {
+    await page.goto('/');
+
+    const firstCard = page.locator('#projectsGrid .project-card').first();
+    const toggle = firstCard.getByRole('button', { name: /QA & Architecture Notes/i });
+    const drawer = firstCard.locator('.project-notes');
+
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(drawer).toBeHidden();
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    await expect(drawer).toBeVisible();
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await expect(drawer).toBeHidden();
   });
 
   test('copies contact email and updates status toast', async ({ page }) => {

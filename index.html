@@ -199,129 +199,253 @@
             <h2>QA &amp; Automation Projects</h2>
           </div>
           <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button class="filter-btn active" type="button" data-project-filter="all" role="tab" aria-selected="true">All Projects</button>
-            <button class="filter-btn" type="button" data-project-filter="ai" role="tab" aria-selected="false">AI &amp; Enterprise</button>
-            <button class="filter-btn" type="button" data-project-filter="automation" role="tab" aria-selected="false">Automation &amp; Code</button>
-            <button class="filter-btn" type="button" data-project-filter="mobile" role="tab" aria-selected="false">Web &amp; Mobile QA</button>
+            <button class="filter-btn active" type="button" data-project-filter="all" role="tab" aria-selected="true">All Projects <span class="tab-count" aria-hidden="true">5</span></button>
+            <button class="filter-btn" type="button" data-project-filter="ai" role="tab" aria-selected="false">AI &amp; Enterprise <span class="tab-count" aria-hidden="true">1</span></button>
+            <button class="filter-btn" type="button" data-project-filter="automation" role="tab" aria-selected="false">Automation &amp; Code <span class="tab-count" aria-hidden="true">4</span></button>
+            <button class="filter-btn" type="button" data-project-filter="mobile" role="tab" aria-selected="false">Web &amp; Mobile QA <span class="tab-count" aria-hidden="true">2</span></button>
           </div>
         </div>
 
         <div class="projects-grid" id="projectsGrid">
-          <article class="project-card" data-project-category="ai automation">
-            <div class="project-top">
-              <span class="project-badge">Enterprise AI QA</span>
-              <span class="project-date">Dec 2025 – Dec 2026</span>
+          <article class="project-card is-flagship" data-project-category="ai automation">
+            <div class="project-body">
+              <div class="project-header">
+                <div class="project-title-row">
+                  <h3>Power Connect AI</h3>
+                  <span class="project-date">Dec 2025 – Dec 2026</span>
+                </div>
+                <div class="project-badges">
+                  <span class="project-badge">AI &amp; Enterprise</span>
+                  <span class="flagship-badge">Flagship</span>
+                </div>
+              </div>
+
+              <div class="impact-callout">
+                <span class="impact-metric">5 Enterprise Integrations + AI/LLM Suite</span>
+                <span class="impact-detail">Voice &amp; Agentic AI validation, REST/SOAP APIs &amp; Burp Suite security checks</span>
+              </div>
+
+              <p class="project-summary">
+                End-to-end manual, automation, API, and security testing for an AI utility communication platform integrated with Oracle, SAP, NorthStar, Jomar, and AUS.
+              </p>
+
+              <div class="chip-list chip-list-subtle">
+                <span class="chip">Selenium</span>
+                <span class="chip">Playwright</span>
+                <span class="chip">REST Assured</span>
+                <span class="chip">Burp Suite</span>
+                <span class="chip">Jenkins</span>
+                <span class="chip">LLM QA</span>
+              </div>
             </div>
-            <h3>Power Connect AI</h3>
-            <p>
-              AI-driven utility communication platform supporting Voice AI, Agentic AI, AI Assistants, external chatbots,
-              and automated reminder calls integrated with Oracle, SAP, NorthStar, Jomar, and AUS systems.
-            </p>
-            <ul class="project-points">
-              <li>Validated LLM responses and intent-based answers for accuracy and expected behavior.</li>
-              <li>Automated critical regression scenarios with Selenium WebDriver (Java, TestNG) &amp; Playwright (JS) in Jenkins CI/CD.</li>
-              <li>Tested APIs with Postman, REST Assured &amp; SOAP; ran SQLi, XSS &amp; RBAC security checks via Burp Suite.</li>
-            </ul>
-            <div class="chip-list">
-              <span class="chip">Selenium</span>
-              <span class="chip">Playwright</span>
-              <span class="chip">REST Assured</span>
-              <span class="chip">Burp Suite</span>
-              <span class="chip">LLM QA</span>
+
+            <div class="project-footer">
+              <div class="project-actions">
+                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-power-connect">
+                  <span>QA &amp; Architecture Notes</span>
+                  <span class="toggle-chevron" aria-hidden="true">▾</span>
+                </button>
+                <a class="footer-link" href="#contact">Discuss Role →</a>
+              </div>
+              <div class="project-notes" id="notes-power-connect" hidden>
+                <ul class="project-points">
+                  <li>Validated Voice AI, Agentic AI, AI Assistant, and external chatbot intents against accuracy and hallucination edge cases.</li>
+                  <li>Automated critical regression scenarios using Selenium WebDriver (Java, TestNG, POM) and Playwright (JavaScript) in Jenkins CI/CD.</li>
+                  <li>Tested REST/SOAP workflows (Postman, REST Assured, Swagger) plus SQLi, XSS, authentication, and RBAC checks via Burp Suite.</li>
+                </ul>
+              </div>
             </div>
           </article>
 
-          <article class="project-card" data-project-category="automation">
-            <div class="project-top">
-              <span class="project-badge">Open Source · Node.js</span>
-              <span class="project-date">Dec 2026 – Present</span>
+          <article class="project-card is-flagship" data-project-category="automation">
+            <div class="project-body">
+              <div class="project-header">
+                <div class="project-title-row">
+                  <h3>Software Tester Job-Finder Agent</h3>
+                  <span class="project-date">Dec 2026 – Present</span>
+                </div>
+                <div class="project-badges">
+                  <span class="project-badge">Node.js Tooling</span>
+                  <span class="flagship-badge">Flagship</span>
+                </div>
+              </div>
+
+              <div class="impact-callout">
+                <span class="impact-metric">1,225+ Live Roles · 10 Source Groups</span>
+                <span class="impact-detail">Zero-dep Node.js scorer, optional Playwright scraper &amp; automated unit suite</span>
+              </div>
+
+              <p class="project-summary">
+                Automated QA job discovery and resume-matching CLI built in Node.js to ingest public APIs and ATS boards, score matches, and output interactive HTML/CSV/JSON reports.
+              </p>
+
+              <div class="chip-list chip-list-subtle">
+                <span class="chip">JavaScript</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">Playwright</span>
+                <span class="chip">REST APIs</span>
+                <span class="chip">node:test</span>
+              </div>
             </div>
-            <h3>Software Tester Job-Finder Agent</h3>
-            <p>
-              Zero-dependency Node.js (JavaScript) agent that fetches live QA/SDET jobs from public APIs &amp; ATS boards
-              (Greenhouse, Lever, AshbyHQ), scores roles against resume skills, and outputs HTML/CSV/JSON reports.
-            </p>
-            <ul class="project-points">
-              <li>Concurrent fetchers across 10 source groups + optional Playwright Chromium career-page scraper.</li>
-              <li>Boundary-aware skill scoring, seniority filtering, cross-board deduplication, and <code>node:test</code> unit tests.</li>
-            </ul>
-            <div class="chip-list">
-              <span class="chip">JavaScript</span>
-              <span class="chip">Node.js</span>
-              <span class="chip">Playwright</span>
-              <span class="chip">REST APIs</span>
-              <span class="chip">node:test</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Mohannagaraj17/software-tester-job-agent" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+
+            <div class="project-footer">
+              <div class="project-actions">
+                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-job-agent">
+                  <span>QA &amp; Architecture Notes</span>
+                  <span class="toggle-chevron" aria-hidden="true">▾</span>
+                </button>
+                <a class="footer-link" href="https://github.com/Mohannagaraj17/software-tester-job-agent" target="_blank" rel="noopener noreferrer">GitHub Repo →</a>
+              </div>
+              <div class="project-notes" id="notes-job-agent" hidden>
+                <ul class="project-points">
+                  <li>Concurrent ingestion across Remotive, Jobicy, RemoteOK, Arbeitnow, Greenhouse, Lever, AshbyHQ, and optional Playwright scraping.</li>
+                  <li>Boundary-aware keyword matching (prevents <code>java</code> vs <code>javascript</code> collisions), seniority filtering, and URL/title deduplication.</li>
+                  <li>Verified with 8/8 automated unit tests in <code>node:test</code> and interactive filterable HTML dashboard output.</li>
+                </ul>
+              </div>
             </div>
           </article>
 
           <article class="project-card" data-project-category="automation mobile">
-            <div class="project-top">
-              <span class="project-badge">Web &amp; Mobile QA</span>
-              <span class="project-date">Sep 2025 – Nov 2025</span>
+            <div class="project-body">
+              <div class="project-header">
+                <div class="project-title-row">
+                  <h3>My Cookie Family – Task &amp; Event Platform</h3>
+                  <span class="project-date">Sep 2025 – Nov 2025</span>
+                </div>
+                <div class="project-badges">
+                  <span class="project-badge">Web &amp; Mobile QA</span>
+                </div>
+              </div>
+
+              <div class="impact-callout">
+                <span class="impact-metric">~25% Manual Effort Reduced · 100+ Cases</span>
+                <span class="impact-detail">Selenium Java POM regression, Postman/Swagger APIs &amp; JMeter load tests</span>
+              </div>
+
+              <p class="project-summary">
+                Cross-platform functional, UI/UX, API, and performance validation for a family task and event management application across web and mobile releases.
+              </p>
+
+              <div class="chip-list chip-list-subtle">
+                <span class="chip">Selenium POM</span>
+                <span class="chip">TestNG</span>
+                <span class="chip">Postman</span>
+                <span class="chip">Swagger</span>
+                <span class="chip">JMeter</span>
+                <span class="chip">JIRA</span>
+              </div>
             </div>
-            <h3>My Cookie Family – Task &amp; Event Platform</h3>
-            <p>
-              Task and event management platform across web and mobile supporting family activities, event invitations,
-              and release validation.
-            </p>
-            <ul class="project-points">
-              <li>Designed and executed 100+ test cases across functional, UI/UX, smoke, sanity, and E2E flows.</li>
-              <li>Built Selenium WebDriver (Java, TestNG, POM) regression scripts reducing manual effort by ~25%.</li>
-              <li>Performed API testing (Postman, Swagger) and performance/load testing with Apache JMeter.</li>
-            </ul>
-            <div class="chip-list">
-              <span class="chip">Selenium POM</span>
-              <span class="chip">TestNG</span>
-              <span class="chip">Postman</span>
-              <span class="chip">JMeter</span>
-              <span class="chip">JIRA</span>
+
+            <div class="project-footer">
+              <div class="project-actions">
+                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-cookie-family">
+                  <span>QA &amp; Architecture Notes</span>
+                  <span class="toggle-chevron" aria-hidden="true">▾</span>
+                </button>
+                <a class="footer-link" href="#skills">View Stack →</a>
+              </div>
+              <div class="project-notes" id="notes-cookie-family" hidden>
+                <ul class="project-points">
+                  <li>Designed and executed 100+ test cases spanning smoke, sanity, UI/UX, and end-to-end release cycles.</li>
+                  <li>Implemented Page Object Model regression scripts in Core Java + TestNG to cut repetitive manual checks by ~25%.</li>
+                  <li>Executed load and stress benchmarks in Apache JMeter and tracked defect lifecycles in JIRA and Google Sheets.</li>
+                </ul>
+              </div>
             </div>
           </article>
 
           <article class="project-card" data-project-category="mobile">
-            <div class="project-top">
-              <span class="project-badge">Mobile App QA</span>
-              <span class="project-date">Oct 2025 – Dec 2025</span>
+            <div class="project-body">
+              <div class="project-header">
+                <div class="project-title-row">
+                  <h3>Gear Giver – Sports Gear Donation App</h3>
+                  <span class="project-date">Oct 2025 – Dec 2025</span>
+                </div>
+                <div class="project-badges">
+                  <span class="project-badge">Mobile App QA</span>
+                </div>
+              </div>
+
+              <div class="impact-callout">
+                <span class="impact-metric">End-to-End Mobile &amp; Payment QA</span>
+                <span class="impact-detail">Validated checkout fees, real-time chat, push alerts &amp; Postman APIs</span>
+              </div>
+
+              <p class="project-summary">
+                Manual functional, UI/UX, and API testing for a mobile equipment-donation marketplace covering search, cart, payment, and real-time messaging.
+              </p>
+
+              <div class="chip-list chip-list-subtle">
+                <span class="chip">Mobile QA</span>
+                <span class="chip">UI/UX</span>
+                <span class="chip">Postman</span>
+                <span class="chip">Payment Flows</span>
+                <span class="chip">JIRA</span>
+              </div>
             </div>
-            <h3>Gear Giver – Sports Gear Donation App</h3>
-            <p>
-              Mobile application enabling users to donate, search, request, chat, and manage sports equipment orders.
-            </p>
-            <ul class="project-points">
-              <li>Conducted manual functional and UI/UX testing across donation, search, cart, and request workflows.</li>
-              <li>Validated payment flows, handling/shipping charges, real-time chat, and push notifications; tested APIs via Postman.</li>
-            </ul>
-            <div class="chip-list">
-              <span class="chip">Mobile QA</span>
-              <span class="chip">UI/UX</span>
-              <span class="chip">Postman</span>
-              <span class="chip">Payment Flows</span>
-              <span class="chip">JIRA</span>
+
+            <div class="project-footer">
+              <div class="project-actions">
+                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-gear-giver">
+                  <span>QA &amp; Architecture Notes</span>
+                  <span class="toggle-chevron" aria-hidden="true">▾</span>
+                </button>
+                <a class="footer-link" href="#experience">Role Context →</a>
+              </div>
+              <div class="project-notes" id="notes-gear-giver" hidden>
+                <ul class="project-points">
+                  <li>Tested donation listing, search filtering, cart updates, and request approval edge cases on mobile.</li>
+                  <li>Verified handling-fee and shipping calculations, real-time chat delivery, push notifications, and REST endpoints via Postman.</li>
+                </ul>
+              </div>
             </div>
           </article>
 
           <article class="project-card" data-project-category="automation">
-            <div class="project-top">
-              <span class="project-badge">Python Tooling</span>
-              <span class="project-date">Sep 2024 – May 2025</span>
+            <div class="project-body">
+              <div class="project-header">
+                <div class="project-title-row">
+                  <h3>Internal Design Workflow Automation Tool</h3>
+                  <span class="project-date">Sep 2024 – May 2025</span>
+                </div>
+                <div class="project-badges">
+                  <span class="project-badge">Python Tooling</span>
+                </div>
+              </div>
+
+              <div class="impact-callout">
+                <span class="impact-metric">30% Faster Design Workflows</span>
+                <span class="impact-detail">Python batch image CLI + Pillow/Tkinter drag-and-drop desktop GUI</span>
+              </div>
+
+              <p class="project-summary">
+                Custom Python desktop utility and CLI automation scripts built at Amman Graphics to eliminate repetitive manual batch image resizing and file conversion.
+              </p>
+
+              <div class="chip-list chip-list-subtle">
+                <span class="chip">Python</span>
+                <span class="chip">Pillow</span>
+                <span class="chip">Tkinter</span>
+                <span class="chip">CLI Tools</span>
+                <span class="chip">Git</span>
+              </div>
             </div>
-            <h3>Internal Design Workflow Automation Tool</h3>
-            <p>
-              Desktop automation utility built at Amman Graphics to streamline repetitive batch image processing for designers.
-            </p>
-            <ul class="project-points">
-              <li>Developed Python scripts for batch resizing, renaming, and file conversion—improving workflow efficiency by 30%.</li>
-              <li>Built a drag-and-drop GUI utility using Pillow &amp; Tkinter integrated with Adobe CLI workflows and Git.</li>
-            </ul>
-            <div class="chip-list">
-              <span class="chip">Python</span>
-              <span class="chip">Pillow</span>
-              <span class="chip">Tkinter</span>
-              <span class="chip">CLI Tools</span>
-              <span class="chip">Git</span>
+
+            <div class="project-footer">
+              <div class="project-actions">
+                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-amman-tool">
+                  <span>QA &amp; Architecture Notes</span>
+                  <span class="toggle-chevron" aria-hidden="true">▾</span>
+                </button>
+                <a class="footer-link" href="#experience">Experience →</a>
+              </div>
+              <div class="project-notes" id="notes-amman-tool" hidden>
+                <ul class="project-points">
+                  <li>Built modular Python scripts for batch resizing, renaming, and format conversion integrated with Adobe CLI workflows.</li>
+                  <li>Designed an internal Tkinter + Pillow drag-and-drop UI and maintained modules with Git and Agile task tracking.</li>
+                </ul>
+              </div>
             </div>
           </article>
         </div>

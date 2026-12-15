@@ -18,13 +18,19 @@ test('index.html contains Mohan Nagaraj profile, links, and accessibility landma
   assert.match(html, /<main id="main-content">/);
 });
 
-test('index.html includes all 5 skill groups, 5 projects, and 8 certifications', () => {
+test('index.html includes all 5 skill groups, 5 projects, flagship callouts, and 8 certifications', () => {
   const skillCards = html.match(/class="skill-card"/g) || [];
-  const projectCards = html.match(/class="project-card"/g) || [];
+  const projectCards = html.match(/class="project-card(?:\s|")/g) || [];
+  const flagshipCards = html.match(/class="project-card is-flagship"/g) || [];
+  const impactCallouts = html.match(/class="impact-callout"/g) || [];
+  const notesToggles = html.match(/class="notes-toggle"/g) || [];
   const certCards = html.match(/class="cert-card"/g) || [];
 
   assert.equal(skillCards.length, 5);
   assert.equal(projectCards.length, 5);
+  assert.equal(flagshipCards.length, 2);
+  assert.equal(impactCallouts.length, 5);
+  assert.equal(notesToggles.length, 5);
   assert.equal(certCards.length, 8);
   assert.match(html, /Fundamentals of LLMs/);
   assert.match(html, /Introduction to Playwright/);
