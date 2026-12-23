@@ -29,9 +29,10 @@ test('index.html includes 6 skill cards, 6 project cards, and 8 cert cards', () 
   assert.equal(certCards.length, 8);
 });
 
-test('local resume PDF and certificate assets exist on disk', () => {
+test('local resume PDF, profile photo, and certificate assets exist on disk', () => {
   const requiredAssets = [
     'assets/Mohan_Software_Test_Engineer_Resume.pdf',
+    'assets/mohan-profile.jpg',
     'assets/certs/hf-fundamentals-llm.webp',
     'assets/certs/tau-intro-playwright.jpg',
     'assets/certs/tau-service-apis.jpg',
@@ -41,6 +42,7 @@ test('local resume PDF and certificate assets exist on disk', () => {
   for (const rel of requiredAssets) {
     assert.equal(existsSync(resolve(rootDir, rel)), true, `Missing asset: ${rel}`);
   }
+  assert.match(html, /src="assets\/mohan-profile\.jpg"/);
 });
 
 test('assets, themes, modals, and reduced-motion rules are wired with no placeholders', () => {
