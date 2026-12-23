@@ -1,1401 +1,641 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohan Nagaraj | Software Test Engineer &amp; SDET (Selenium, Playwright, API &amp; AI QA)</title>
-  <meta name="description" content="Mohan Nagaraj — Software Test Engineer with 1.3+ years of QA experience and 2+ years of overall technical experience. Skilled in Selenium WebDriver (Java), Playwright (JS), TestNG, POM, Postman, REST Assured, Jenkins CI/CD, JMeter, Burp Suite, SQL, and Voice/Agentic AI &amp; LLM testing." />
-  <meta name="keywords" content="Mohan Nagaraj, Software Test Engineer, SDET, QA Automation Engineer, Selenium Java, Playwright JavaScript, REST Assured, Postman, JMeter, Burp Suite, AI Testing, LLM QA, Coimbatore, Chennai, Bengaluru" />
-  <meta name="author" content="Mohan Nagaraj" />
+  <title>Mohan | Software Test Engineer &amp; QA Automation Portfolio</title>
+  <meta name="description" content="Mohan — Software Test Engineer with 1.3+ years of QA experience and 2+ years of technical experience across Selenium, Playwright, REST Assured, Postman, JMeter, Burp Suite, Voice AI, Agentic AI, and LLM validation." />
+  <meta name="keywords" content="Mohan, Software Test Engineer, QA Automation Engineer, SDET, Selenium WebDriver, Playwright, REST Assured, Postman, JMeter, Burp Suite, AI Testing, Tiruppur, Coimbatore" />
+  <meta name="author" content="Mohan" />
   <link rel="canonical" href="https://mohannagaraj17.github.io/mohan-qa-portfolio/" />
 
-  <!-- Open Graph / Social Metadata -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Mohan Nagaraj | Software Test Engineer &amp; SDET Portfolio" />
-  <meta property="og:description" content="1.3+ yrs QA Automation &amp; 2+ yrs technical experience across Selenium, Playwright, REST Assured, Jenkins, JMeter, Burp Suite, SQL, and Voice/Agentic AI testing." />
+  <meta property="og:title" content="Mohan | Software Test Engineer &amp; QA Automation" />
+  <meta property="og:description" content="Software Test Engineer skilled in Selenium, Playwright, API testing, JMeter, Burp Suite, and Voice/Agentic AI &amp; LLM QA." />
   <meta property="og:url" content="https://mohannagaraj17.github.io/mohan-qa-portfolio/" />
-  <meta property="og:site_name" content="Mohan Nagaraj SDET Portfolio" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mohan Nagaraj | Software Test Engineer &amp; SDET" />
-  <meta name="twitter:description" content="QA Automation, API, Performance, Security &amp; AI/LLM Testing Portfolio." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
+  <!-- Sticky Navigation Bar -->
   <header class="site-header">
-    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Mohan Nagaraj Home">
-        <span class="brand-badge">MN</span>
-        <span class="brand-text">Mohan<span class="accent">.qa</span></span>
-      </a>
+      <a class="brand" href="#home" aria-label="Mohan Home">M<span class="brand-dot">.</span></a>
+
+      <nav class="nav-links" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
       <div class="nav-controls">
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle Dark / Light theme">
-          <span class="theme-icon" aria-hidden="true">☀</span>
-          <span class="theme-label">Light</span>
+        <button class="icon-circle-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle Light / Dark theme">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
         </button>
-
-        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle menu">
           <span></span><span></span><span></span>
         </button>
       </div>
-
-      <nav class="nav-links" id="primaryNav" aria-label="Primary Navigation">
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#automation-showcase">Automation</a>
-        <a href="#api-showcase">API &amp; SQL</a>
-        <a href="#ai-security">AI &amp; Security</a>
-        <a href="#github">GitHub</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#contact" class="nav-cta">Resume &amp; Contact</a>
-      </nav>
     </div>
   </header>
 
   <main id="main-content">
     <!-- Hero Section -->
-    <section class="hero" id="top">
-      <div class="hero-glow" aria-hidden="true"></div>
+    <section class="hero-band" id="home">
       <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="status-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            Available for QA Automation / SDET Roles · 15 Days or Less
-          </div>
-
-          <h1>Mohan Nagaraj</h1>
-          <p class="hero-role">Software Test Engineer &amp; SDET</p>
-          <p class="hero-lead">
-            Software Test Engineer with <strong>1.3+ years of QA experience</strong> and <strong>2+ years of overall technical experience</strong> across manual and automated quality engineering—combining <strong>Selenium WebDriver (Java)</strong>, <strong>Playwright (JavaScript)</strong>, <strong>TestNG &amp; POM</strong>, <strong>Postman &amp; REST Assured</strong>, <strong>Jenkins CI/CD</strong>, <strong>JMeter</strong>, <strong>Burp Suite</strong>, <strong>SQL validation</strong>, and <strong>Voice AI, Agentic AI &amp; LLM testing</strong>.
+        <div>
+          <p class="hero-greeting">Hi, I'm</p>
+          <h1 class="hero-name">Mohan</h1>
+          <p class="hero-subtitle">Software Test Engineer &amp; QA Automation Engineer</p>
+          <p class="hero-bio">
+            I break bugs before users find them—automating web, mobile, API, performance, security, and AI-driven workflows with clean, reliable test engineering.
           </p>
 
-          <ul class="hero-highlights" aria-label="Core Competencies">
-            <li>Selenium (Java) &amp; Playwright (JS)</li>
-            <li>TestNG &amp; POM Framework</li>
-            <li>Postman &amp; REST Assured APIs</li>
-            <li>Jenkins CI/CD &amp; SQL Validation</li>
-            <li>JMeter Perf &amp; Burp Suite Security</li>
-            <li>Voice, Agentic AI &amp; LLM Testing</li>
-          </ul>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-secondary" href="assets/Mohan_Software_Test_Engineer_Resume.pdf" download="Mohan_Software_Test_Engineer_Resume.pdf">Download Resume</a>
+          </div>
 
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View Projects</a>
-            <a class="btn btn-emerald" href="assets/Mohan_Nagaraj_Resume.pdf" download="Mohan_Nagaraj_SDET_Resume.pdf">Download Resume PDF</a>
-            <a class="btn btn-secondary" href="https://github.com/Mohannagaraj17" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/mohan-nagaraj-qa/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <div class="social-row-wrap">
+            <span class="social-label">Find me on</span>
+            <div class="social-icons">
+              <a class="icon-circle-btn" href="https://www.linkedin.com/in/mohan-nagaraj-qa/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+              <a class="icon-circle-btn" href="https://github.com/Mohannagaraj17" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+              </a>
+              <a class="icon-circle-btn" href="https://wa.me/916383046776" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WA</a>
+              <a class="icon-circle-btn" href="mailto:mohannagaraj2002@gmail.com" aria-label="Email">✉</a>
+            </div>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="SDET Profile Specification">
-          <div class="card-header-bar">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="mono-label">sdet-profile.spec.js</span>
+        <div class="hero-visual">
+          <div class="hero-portrait-frame">
+            <span class="doodle-sparkle sparkle-top" aria-hidden="true">✦</span>
+            <span class="doodle-sparkle sparkle-left" aria-hidden="true">✎</span>
+            <!-- Hand-drawn style QA Engineer Illustration -->
+            <svg class="hero-illustration" viewBox="0 0 260 260" role="img" aria-label="Cartoon illustration of Mohan testing software on a laptop">
+              <circle cx="130" cy="130" r="106" fill="#f5d8c8" stroke="#231a14" stroke-width="3" stroke-dasharray="7 6"/>
+              <!-- Desk -->
+              <rect x="40" y="198" width="180" height="14" rx="7" fill="#e07a52" stroke="#231a14" stroke-width="3"/>
+              <!-- Character Head & Hair -->
+              <path d="M96 76 C96 48, 164 48, 164 78 L164 88 L96 88 Z" fill="#231a14"/>
+              <circle cx="130" cy="94" r="32" fill="#f3c6a5" stroke="#231a14" stroke-width="3"/>
+              <path d="M98 84 Q130 62 162 84" fill="#231a14"/>
+              <!-- Glasses -->
+              <rect x="108" y="86" width="18" height="12" rx="4" fill="#ffffff" stroke="#231a14" stroke-width="2.5"/>
+              <rect x="134" y="86" width="18" height="12" rx="4" fill="#ffffff" stroke="#231a14" stroke-width="2.5"/>
+              <line x1="126" y1="92" x2="134" y2="92" stroke="#231a14" stroke-width="2.5"/>
+              <circle cx="117" cy="92" r="2.3" fill="#231a14"/>
+              <circle cx="143" cy="92" r="2.3" fill="#231a14"/>
+              <path d="M122 108 Q130 115 138 108" fill="none" stroke="#231a14" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Hoodie / Shoulders -->
+              <path d="M84 198 C84 150, 102 132, 130 132 C158 132, 176 150, 176 198 Z" fill="#b9cfba" stroke="#231a14" stroke-width="3"/>
+              <!-- Laptop -->
+              <rect x="78" y="148" width="104" height="52" rx="8" fill="#ffffff" stroke="#231a14" stroke-width="3"/>
+              <path d="M104 174 L118 186 L152 162" fill="none" stroke="#c9623b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Floating Bug Badge -->
+              <circle cx="206" cy="72" r="18" fill="#ecc154" stroke="#231a14" stroke-width="2.5"/>
+              <text x="206" y="77" text-anchor="middle" font-size="14" font-weight="900" fill="#231a14">QA</text>
+            </svg>
           </div>
-          <div class="terminal-body">
-            <p class="code-line"><span class="kw">const</span> engineer = {</p>
-            <p class="code-line indent">role: <span class="str">"Software Test Engineer / SDET"</span>,</p>
-            <p class="code-line indent">qaExperience: <span class="str">"1.3+ years"</span>,</p>
-            <p class="code-line indent">totalTechExperience: <span class="str">"2+ years"</span>,</p>
-            <p class="code-line indent">automation: [<span class="str">"Selenium Java"</span>, <span class="str">"Playwright JS"</span>, <span class="str">"TestNG"</span>, <span class="str">"POM"</span>],</p>
-            <p class="code-line indent">apiAndData: [<span class="str">"Postman"</span>, <span class="str">"REST Assured"</span>, <span class="str">"SQL"</span>],</p>
-            <p class="code-line indent">nonFunctional: [<span class="str">"JMeter"</span>, <span class="str">"Burp Suite"</span>, <span class="str">"Jenkins"</span>],</p>
-            <p class="code-line indent">aiTesting: [<span class="str">"Voice AI"</span>, <span class="str">"Agentic AI"</span>, <span class="str">"LLM Eval"</span>]</p>
-            <p class="code-line">};</p>
-            <div class="assertion-pass">✓ Verified: 8 Certifications · E2E Tested via GitHub Actions</div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Highlights Strip -->
-    <section class="metrics-strip" id="statsDashboard" aria-label="Career Highlights">
-      <div class="container metrics-grid">
-        <div class="metric-item">
-          <span class="metric-value"><span data-count-to="1.3" data-decimals="1">1.3</span>+ Yrs</span>
-          <span class="metric-label">Dedicated QA Experience</span>
-        </div>
-        <div class="metric-item">
-          <span class="metric-value"><span data-count-to="2" data-decimals="0">2</span>+ Yrs</span>
-          <span class="metric-label">Overall Technical Experience</span>
-        </div>
-        <div class="metric-item">
-          <span class="metric-value"><span data-count-to="4" data-decimals="0">4</span> Pro · <span data-count-to="1" data-decimals="0">1</span> OSS</span>
-          <span class="metric-label">Verified Projects Shipped</span>
-        </div>
-        <div class="metric-item">
-          <span class="metric-value"><span data-count-to="8" data-decimals="0">8</span> Certs</span>
-          <span class="metric-label">TestAutomationU, Hugging Face &amp; More</span>
         </div>
       </div>
     </section>
 
-    <!-- Technical Skills Section (8 Requested Categories) -->
-    <section class="section skills-section" id="skills">
-      <div class="skills-bg-effects" aria-hidden="true">
-        <span class="skills-orb orb-1"></span>
-        <span class="skills-orb orb-2"></span>
+    <!-- Highlight Strip -->
+    <section class="highlight-strip" aria-label="Core Strengths">
+      <div class="container highlight-grid">
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">⚙</span>
+          <span>QA Automation &amp; SDET</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">⇄</span>
+          <span>REST &amp; SOAP API Validation</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">🛡</span>
+          <span>JMeter &amp; Burp Suite Security</span>
+        </div>
+        <div class="highlight-item">
+          <span class="highlight-icon" aria-hidden="true">✦</span>
+          <span>Voice, Agentic AI &amp; LLM QA</span>
+        </div>
       </div>
+    </section>
+
+    <!-- About Me -->
+    <section class="band band-alt" id="about">
       <div class="container">
-        <div class="skills-header">
-          <div class="skills-heading-wrap">
-            <p class="section-tag">TECHNICAL TOOLKIT</p>
-            <h2>Technical Skills</h2>
-            <span class="skills-title-underline" aria-hidden="true"></span>
-            <p class="skills-subtitle">
-              Production-tested QA automation, API, performance, security, and AI testing stack built across 1.3+ years of dedicated QA engineering and 2+ years of technical experience.
+        <span class="section-eyebrow">get to know</span>
+        <h2 class="section-title underline-doodle">About Me</h2>
+
+        <div class="about-grid">
+          <div>
+            <p class="about-copy">
+              Software Test Engineer with <strong>1.3+ years of dedicated QA experience</strong> and <strong>2+ years of overall technical experience</strong> across manual and automation testing for web, mobile, API, and AI-driven applications. Hands-on with <strong>Selenium WebDriver (Core Java, TestNG, POM)</strong>, <strong>Playwright (JavaScript)</strong>, <strong>Postman &amp; REST Assured</strong>, <strong>Jenkins CI/CD</strong>, <strong>Apache JMeter</strong>, <strong>Burp Suite</strong>, and validation of <strong>Voice AI, Agentic AI, and LLM responses</strong>.
             </p>
+
+            <div class="about-info-grid">
+              <div class="info-kv">
+                <span class="info-k">Name</span>
+                <span class="info-v">Mohan</span>
+              </div>
+              <div class="info-kv">
+                <span class="info-k">Location</span>
+                <span class="info-v">Tiruppur, Tamil Nadu, India</span>
+              </div>
+              <div class="info-kv">
+                <span class="info-k">Email</span>
+                <span class="info-v">mohannagaraj2002@gmail.com</span>
+              </div>
+              <div class="info-kv">
+                <span class="info-k">Phone</span>
+                <span class="info-v">+91 63830 46776</span>
+              </div>
+            </div>
+
+            <div class="stats-row" id="statsDashboard">
+              <div class="stat-card">
+                <span class="stat-value">1.3+</span>
+                <span class="stat-label">Years QA Exp</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">200+</span>
+                <span class="stat-label">Tests Automated</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">500+</span>
+                <span class="stat-label">JMeter Load Users</span>
+              </div>
+            </div>
           </div>
 
-          <div class="filter-bar skills-filter-bar" role="tablist" aria-label="Filter skills by category">
-            <button class="filter-btn active" type="button" data-skill-filter="all" role="tab" aria-selected="true">All <span class="tab-count" aria-hidden="true">8</span></button>
-            <button class="filter-btn" type="button" data-skill-filter="automation" role="tab" aria-selected="false">Automation</button>
-            <button class="filter-btn" type="button" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
-            <button class="filter-btn" type="button" data-skill-filter="api" role="tab" aria-selected="false">API Testing</button>
-            <button class="filter-btn" type="button" data-skill-filter="cicd" role="tab" aria-selected="false">CI/CD</button>
-            <button class="filter-btn" type="button" data-skill-filter="performance" role="tab" aria-selected="false">Performance</button>
-            <button class="filter-btn" type="button" data-skill-filter="security" role="tab" aria-selected="false">Security</button>
-            <button class="filter-btn" type="button" data-skill-filter="database" role="tab" aria-selected="false">Database</button>
-            <button class="filter-btn" type="button" data-skill-filter="ai" role="tab" aria-selected="false">AI Testing</button>
+          <div class="about-illustration-card">
+            <svg viewBox="0 0 280 200" role="img" aria-label="QA Test Pipeline Doodle">
+              <rect x="14" y="18" width="252" height="164" rx="14" fill="#fdf9f2" stroke="#231a14" stroke-width="2.5"/>
+              <circle cx="34" cy="36" r="5" fill="#e07a52" stroke="#231a14" stroke-width="1.5"/>
+              <circle cx="50" cy="36" r="5" fill="#ecc154" stroke="#231a14" stroke-width="1.5"/>
+              <circle cx="66" cy="36" r="5" fill="#b9cfba" stroke="#231a14" stroke-width="1.5"/>
+              <rect x="28" y="56" width="102" height="44" rx="8" fill="#b9cfba" stroke="#231a14" stroke-width="2"/>
+              <text x="79" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#231a14">Selenium / PW</text>
+              <text x="79" y="90" text-anchor="middle" font-size="9.5" font-weight="700" fill="#231a14">POM Regression</text>
+              <rect x="150" y="56" width="102" height="44" rx="8" fill="#ecc154" stroke="#231a14" stroke-width="2"/>
+              <text x="201" y="75" text-anchor="middle" font-size="11" font-weight="800" fill="#231a14">API &amp; Security</text>
+              <text x="201" y="90" text-anchor="middle" font-size="9.5" font-weight="700" fill="#231a14">REST · Burp Suite</text>
+              <rect x="28" y="114" width="224" height="48" rx="8" fill="#f2bba0" stroke="#231a14" stroke-width="2"/>
+              <text x="140" y="135" text-anchor="middle" font-size="11.5" font-weight="900" fill="#231a14">Voice AI · Agentic AI · LLM Checks</text>
+              <text x="140" y="151" text-anchor="middle" font-size="9.5" font-weight="800" fill="#231a14">Jenkins CI/CD · 8 Certifications · Verified QA</text>
+            </svg>
+            <p class="about-caption">Quality Engineering Across UI, API &amp; AI</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Skills & Technologies (3x2 Grid) -->
+    <section class="band" id="skills">
+      <div class="container">
+        <span class="section-eyebrow">my toolkit</span>
+        <h2 class="section-title underline-doodle">Skills &amp; Technologies</h2>
 
         <div class="skills-grid" id="skillsGrid">
-          <!-- 1. Automation -->
-          <article class="skill-card" data-category="automation" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8"/><path d="M12 18v2"/><path d="m9 11 2 2 4-4"/></svg>
-                </span>
-                <h3>Automation</h3>
-              </div>
-              <span class="proficiency-badge level-handson">Hands-on</span>
+          <article class="doodle-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon" aria-hidden="true">⚡</span>
+              <h3>Test Automation</h3>
             </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Selenium WebDriver</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>Playwright</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>TestNG</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="8.5" y="14" width="7" height="7" rx="1"/></svg>POM</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M5 8l14 8M19 8 5 16"/></svg>Cucumber</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">UI &amp; E2E Frameworks</span>
-              <span class="skill-count">5 tools</span>
-            </div>
-          </article>
-
-          <!-- 2. Programming -->
-          <article class="skill-card" data-category="programming" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
-                </span>
-                <h3>Programming</h3>
-              </div>
-              <span class="proficiency-badge level-handson">Hands-on</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 17c4 2 8 2 12 0"/><path d="M9 11c0-2 2-3 2-5"/><path d="M14 11c0-2 2-3 2-5"/></svg>Java</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 10v5a2 2 0 0 1-2 2"/><path d="M16 11.5a1.5 1.5 0 0 0-1.5-1.5c-1 0-1.5.6-1.5 1.5s.5 1.3 1.5 1.6 1.5.7 1.5 1.7a1.5 1.5 0 0 1-1.5 1.5c-.9 0-1.5-.5-1.5-1.3"/></svg>JavaScript</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3h4a3 3 0 0 1 3 3v3H9a3 3 0 0 0-3 3v3"/><path d="M12 21H8a3 3 0 0 1-3-3v-3h10a3 3 0 0 0 3-3V9"/></svg>Python</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">Test &amp; Scripting Core</span>
-              <span class="skill-count">3 languages</span>
-            </div>
-          </article>
-
-          <!-- 3. API Testing -->
-          <article class="skill-card" data-category="api" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-                </span>
-                <h3>API Testing</h3>
-              </div>
-              <span class="proficiency-badge level-handson">Hands-on</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 15 6-6"/><path d="M10 9h5v5"/></svg>Postman</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>REST Assured</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 6c-2 0-2 2-2 4s-1 2-2 2c1 0 2 0 2 2s0 4 2 4"/><path d="M16 6c2 0 2 2 2 4s1 2 2 2c-1 0-2 0-2 2s0 4-2 4"/></svg>Swagger</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="7 8 3 12 7 16"/><polyline points="17 8 21 12 17 16"/><line x1="14" y1="5" x2="10" y2="19"/></svg>SOAP</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">REST, SOAP &amp; Contracts</span>
-              <span class="skill-count">4 tools</span>
-            </div>
-          </article>
-
-          <!-- 4. CI/CD -->
-          <article class="skill-card" data-category="cicd" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M6 9v6a3 3 0 0 0 3 3h6"/><path d="M18 9v6"/></svg>
-                </span>
-                <h3>CI/CD</h3>
-              </div>
-              <span class="proficiency-badge level-intermediate">Intermediate</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Jenkins</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M6 8.5v7a2 2 0 0 0 2 2h7.5"/></svg>Git</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="M4 7l8 4 8-4"/></svg>Maven</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">Pipelines &amp; Builds</span>
-              <span class="skill-count">4 tools</span>
-            </div>
-          </article>
-
-          <!-- 5. Performance -->
-          <article class="skill-card" data-category="performance" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
-                </span>
-                <h3>Performance</h3>
-              </div>
-              <span class="proficiency-badge level-intermediate">Intermediate</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>JMeter</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 20h18"/><path d="M7 16v-4"/><path d="M12 16V8"/><path d="M17 16v-7"/></svg>Load Testing</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Stress Testing</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">Throughput &amp; Latency</span>
-              <span class="skill-count">3 capabilities</span>
-            </div>
-          </article>
-
-          <!-- 6. Security -->
-          <article class="skill-card" data-category="security" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-                </span>
-                <h3>Security</h3>
-              </div>
-              <span class="proficiency-badge level-intermediate">Intermediate</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Z"/></svg>Burp Suite</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="7" ry="3"/><path d="M5 5v14c0 1.7 3.1 3 7 3s7-1.3 7-3V5"/></svg>SQLi</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>XSS</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>RBAC</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">App &amp; API Security</span>
-              <span class="skill-count">4 checks</span>
-            </div>
-          </article>
-
-          <!-- 7. Database -->
-          <article class="skill-card" data-category="database" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
-                </span>
-                <h3>Database</h3>
-              </div>
-              <span class="proficiency-badge level-intermediate">Intermediate</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/></svg>SQL</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>SQLite</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">Backend Data Parity</span>
-              <span class="skill-count">2 engines</span>
-            </div>
-          </article>
-
-          <!-- 8. AI Testing -->
-          <article class="skill-card" data-category="ai" tabindex="0">
-            <div class="skill-card-top">
-              <div class="skill-title-group">
-                <span class="skill-icon-box" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3Z"/><path d="M5 18l.9 2.1L8 21l-2.1.9L5 24l-.9-2.1L2 21l2.1-.9L5 18Z"/></svg>
-                </span>
-                <h3>AI Testing</h3>
-              </div>
-              <span class="proficiency-badge level-handson">Hands-on</span>
-            </div>
-            <div class="skill-tags">
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>LLM Validation</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Voice AI</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="2"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2v4"/></svg>Agentic AI</span>
-              <span class="skill-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>Intent-Based Testing</span>
-            </div>
-            <div class="skill-card-foot">
-              <span class="skill-scope">LLM &amp; Conversational QA</span>
-              <span class="skill-count">4 focus areas</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section section-alt projects-section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-tag">PROFESSIONAL &amp; PERSONAL WORK</p>
-            <h2>QA &amp; Automation Projects</h2>
-            <p class="projects-lead">
-              Enterprise AI/ERP quality engineering, full-stack Selenium &amp; Playwright automation frameworks, API/security validation, and open-source SDET tooling.
-            </p>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button class="filter-btn active" type="button" data-project-filter="all" role="tab" aria-selected="true">All Projects <span class="tab-count" aria-hidden="true">5</span></button>
-            <button class="filter-btn" type="button" data-project-filter="professional" role="tab" aria-selected="false">Professional <span class="tab-count" aria-hidden="true">4</span></button>
-            <button class="filter-btn" type="button" data-project-filter="personal" role="tab" aria-selected="false">Personal / OSS <span class="tab-count" aria-hidden="true">1</span></button>
-            <button class="filter-btn" type="button" data-project-filter="automation" role="tab" aria-selected="false">Automation <span class="tab-count" aria-hidden="true">4</span></button>
-            <button class="filter-btn" type="button" data-project-filter="mobile" role="tab" aria-selected="false">Web &amp; Mobile QA <span class="tab-count" aria-hidden="true">2</span></button>
-          </div>
-        </div>
-
-        <div class="projects-grid" id="projectsGrid">
-          <!-- Featured Professional Project 1 -->
-          <article class="project-card is-flagship" data-featured="true" data-project-id="powerconnect-ai" data-project-category="professional ai automation">
-            <div class="featured-card-layout">
-              <div class="project-thumb-wrap project-thumb-featured" aria-label="Sanitized PowerConnect AI QA architecture illustration">
-                <span class="thumb-caption-pill">Sanitized Enterprise QA Architecture</span>
-                <svg viewBox="0 0 560 320" role="img" aria-label="PowerConnect AI Voice AI, Agentic AI, LLM Validation, Oracle/SAP/NorthStar/Jomar/AUS Integrations, and QA Security Flow">
-                  <defs>
-                    <linearGradient id="pcGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
-                      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.06"/>
-                    </linearGradient>
-                  </defs>
-                  <rect x="0" y="0" width="560" height="320" fill="#070f1e"/>
-                  <rect x="14" y="14" width="532" height="292" rx="12" fill="url(#pcGlow)" stroke="#1d3557"/>
-                  <text x="30" y="42" fill="#38bdf8" font-size="11" font-weight="700" font-family="monospace">POWERCONNECT AI · END-TO-END QA ARCHITECTURE</text>
-                  <rect x="28" y="64" width="154" height="74" rx="10" fill="#0e1c34" stroke="#38bdf8" stroke-width="1.5"/>
-                  <text x="105" y="92" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui,sans-serif">Voice &amp; Agentic AI</text>
-                  <text x="105" y="112" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-family="monospace">Assistant &amp; Chatbot</text>
-                  <text x="105" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui,sans-serif">Call, IVR &amp; Reminder Flows</text>
-
-                  <line x1="182" y1="101" x2="208" y2="101" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
-
-                  <rect x="208" y="64" width="148" height="74" rx="10" fill="#0e1c34" stroke="#3b82f6" stroke-width="1.5"/>
-                  <text x="282" y="92" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui,sans-serif">LLM Validation</text>
-                  <text x="282" y="112" text-anchor="middle" fill="#60a5fa" font-size="10.5" font-family="monospace">Intent + Hallucination</text>
-                  <text x="282" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui,sans-serif">Dispatcher 360 Logic</text>
-
-                  <line x1="356" y1="101" x2="382" y2="101" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4 3"/>
-
-                  <rect x="382" y="64" width="148" height="74" rx="10" fill="#0e1c34" stroke="#34d399" stroke-width="1.5"/>
-                  <text x="456" y="92" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui,sans-serif">Enterprise ERPs</text>
-                  <text x="456" y="112" text-anchor="middle" fill="#34d399" font-size="10" font-family="monospace">Oracle · SAP · NorthStar</text>
-                  <text x="456" y="128" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="monospace">Jomar · AUS Integrations</text>
-
-                  <line x1="282" y1="138" x2="282" y2="174" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3"/>
-
-                  <rect x="28" y="176" width="244" height="106" rx="10" fill="#0b172c" stroke="#263f66"/>
-                  <text x="44" y="200" fill="#38bdf8" font-size="11" font-weight="700" font-family="monospace">AUTOMATION &amp; CI/CD LAYER</text>
-                  <text x="44" y="222" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• Selenium WebDriver (Java + TestNG)</text>
-                  <text x="44" y="242" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• Playwright (JavaScript E2E Suites)</text>
-                  <text x="44" y="262" fill="#94a3b8" font-size="11" font-family="system-ui,sans-serif">• Jenkins Pipeline Regression Gate</text>
-
-                  <rect x="286" y="176" width="244" height="106" rx="10" fill="#101830" stroke="#473366"/>
-                  <text x="302" y="200" fill="#c084fc" font-size="11" font-weight="700" font-family="monospace">API &amp; SECURITY VALIDATION</text>
-                  <text x="302" y="222" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• REST Assured &amp; Postman Collections</text>
-                  <text x="302" y="242" fill="#e2e8f0" font-size="11.5" font-family="system-ui,sans-serif">• SOAP / REST Payload Contracts</text>
-                  <text x="302" y="262" fill="#94a3b8" font-size="11" font-family="system-ui,sans-serif">• Burp Suite Auth, SQLi, XSS, RBAC</text>
-                </svg>
-              </div>
-
-              <div class="featured-card-content">
-                <div class="project-header">
-                  <div class="project-badges">
-                    <span class="scope-badge scope-pro">Professional · AIT</span>
-                    <span class="project-badge">AI &amp; Enterprise</span>
-                    <span class="flagship-badge">Featured Project</span>
-                  </div>
-                  <div class="project-title-row">
-                    <h3>PowerConnect AI</h3>
-                    <span class="project-date">Dec 2025 – Dec 2026</span>
-                  </div>
-                </div>
-
-                <div class="impact-callout">
-                  <span class="impact-metric">5 Enterprise Integrations + Voice/IVR &amp; Agentic AI Suite</span>
-                  <span class="impact-detail">Voice AI, Call &amp; IVR call flows, Agentic AI, AI Assistant &amp; External Chatbot validation</span>
-                </div>
-
-                <p class="project-summary">
-                  End-to-end quality engineering across Voice AI, inbound/outbound Call &amp; IVR call flows, Agentic AI, AI Assistant, and external chatbot workflows integrated with Oracle, SAP, NorthStar, Jomar, and AUS—combining LLM intent/response validation with Selenium, Playwright, API, and Burp Suite security testing.
-                </p>
-
-                <ul class="featured-highlights">
-                  <li><strong>Voice AI, Call &amp; IVR Call Testing:</strong> Inbound/outbound voice calls, IVR call-tree &amp; DTMF/voice prompt routing, AI-initiated reminder calls, and Dispatcher 360 orchestration.</li>
-                  <li><strong>LLM Response Validation:</strong> Intent accuracy, response relevance, fallback behavior, and hallucination edge-case checks.</li>
-                  <li><strong>Enterprise Integrations:</strong> Cross-system workflow verification across Oracle, SAP, NorthStar, Jomar, and AUS connectors.</li>
-                </ul>
-
-                <div class="chip-list chip-list-subtle">
-                  <span class="chip">Selenium</span>
-                  <span class="chip">Playwright</span>
-                  <span class="chip">REST Assured</span>
-                  <span class="chip">Postman</span>
-                  <span class="chip">Burp Suite</span>
-                  <span class="chip">Jenkins</span>
-                </div>
-
-                <div class="project-footer">
-                  <div class="project-actions">
-                    <button class="details-btn" type="button" data-project-open="powerconnect-ai">
-                      <span>View Project Details</span>
-                      <span aria-hidden="true">↗</span>
-                    </button>
-                    <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-power-connect">
-                      <span>QA &amp; Architecture Notes</span>
-                      <span class="toggle-chevron" aria-hidden="true">▾</span>
-                    </button>
-                    <a class="footer-link" href="#ai-security">AI &amp; Security QA →</a>
-                  </div>
-                  <div class="project-notes" id="notes-power-connect" hidden>
-                    <ul class="project-points">
-                      <li>Tested Voice AI, Agentic AI, AI Assistant, and external chatbot workflows for LLM response quality and intent-based accuracy.</li>
-                      <li>Validated inbound/outbound call and IVR call flows—including IVR menu/DTMF navigation, voice routing, silence/timeout fallbacks, AI-initiated reminder calls, and Dispatcher 360—across Oracle, SAP, NorthStar, Jomar, and AUS systems.</li>
-                      <li>Automated regression suites using Selenium WebDriver (Java, TestNG) and Playwright (JavaScript) in Jenkins CI/CD; executed REST/SOAP API and Burp Suite security testing.</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Personal / Open-Source Project 2 -->
-          <article class="project-card is-flagship" data-project-id="job-finder-agent" data-project-category="personal automation">
-            <div class="project-body">
-              <div class="project-thumb-wrap" aria-label="Software Tester Job-Finder Agent architecture preview">
-                <span class="thumb-caption-pill">Open Source · GitHub</span>
-                <svg viewBox="0 0 420 156" role="img" aria-label="Job-Finder Agent multi-source API ingestion, Playwright scraping, deduplication, and 8 of 8 unit test validation">
-                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
-                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
-                  <text x="26" y="34" fill="#38bdf8" font-size="10" font-weight="700" font-family="monospace">SOFTWARE TESTER JOB-FINDER AGENT · PIPELINE</text>
-                  <rect x="24" y="48" width="84" height="54" rx="8" fill="#10203a" stroke="#38bdf8"/>
-                  <text x="66" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">Playwright</text>
-                  <text x="66" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">ATS + RSS</text>
-                  <line x1="108" y1="75" x2="124" y2="75" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="124" y="48" width="88" height="54" rx="8" fill="#10203a" stroke="#3b82f6"/>
-                  <text x="168" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">Match Engine</text>
-                  <text x="168" y="88" text-anchor="middle" fill="#60a5fa" font-size="8.5" font-family="monospace">Dedupe + Score</text>
-                  <line x1="212" y1="75" x2="228" y2="75" stroke="#3b82f6" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="228" y="48" width="84" height="54" rx="8" fill="#10203a" stroke="#34d399"/>
-                  <text x="270" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">node:test</text>
-                  <text x="270" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">8 / 8 Passed</text>
-                  <line x1="312" y1="75" x2="328" y2="75" stroke="#34d399" stroke-width="1.6" stroke-dasharray="3 2"/>
-                  <rect x="328" y="48" width="68" height="54" rx="8" fill="#141834" stroke="#c084fc"/>
-                  <text x="362" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="700" font-family="system-ui,sans-serif">Digest</text>
-                  <text x="362" y="88" text-anchor="middle" fill="#c084fc" font-size="8.5" font-family="monospace">Cron Mail</text>
-                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">Greenhouse · Lever · AshbyHQ · Boundary-aware QA keyword matcher</text>
-                </svg>
-              </div>
-
-              <div class="project-header">
-                <div class="project-badges">
-                  <span class="scope-badge scope-personal">Personal / Open Source</span>
-                  <span class="project-badge">Node.js Tooling</span>
-                  <span class="flagship-badge">Flagship</span>
-                </div>
-                <div class="project-title-row">
-                  <h3>Software Tester Job-Finder Agent</h3>
-                  <span class="project-date">Dec 2026 – Present</span>
-                </div>
-              </div>
-
-              <div class="impact-callout">
-                <span class="impact-metric">Automated Job Workflow + Playwright Scraper</span>
-                <span class="impact-detail">Zero-dep Node.js automation framework with 8/8 passing unit tests</span>
-              </div>
-
-              <p class="project-summary">
-                Automated QA job discovery and resume-matching framework featuring multi-source JSON/RSS ingestion, optional Playwright browser scraping, and <code>node:test</code> validation.
-              </p>
-
-              <div class="chip-list chip-list-subtle">
-                <span class="chip">Playwright</span>
-                <span class="chip">JavaScript</span>
-                <span class="chip">Node.js</span>
-                <span class="chip">REST APIs</span>
-                <span class="chip">node:test</span>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="project-actions">
-                <button class="details-btn" type="button" data-project-open="job-finder-agent">
-                  <span>View Details</span>
-                  <span aria-hidden="true">↗</span>
-                </button>
-                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-job-agent">
-                  <span>QA &amp; Architecture Notes</span>
-                  <span class="toggle-chevron" aria-hidden="true">▾</span>
-                </button>
-                <a class="footer-link" href="https://github.com/Mohannagaraj17/software-tester-job-agent" target="_blank" rel="noopener noreferrer">GitHub Repo →</a>
-              </div>
-              <div class="project-notes" id="notes-job-agent" hidden>
-                <ul class="project-points">
-                  <li>Built modular Node.js job search workflow fetching public JSON/RSS feeds and ATS boards (Greenhouse, Lever, AshbyHQ) plus optional Playwright Chromium scraping.</li>
-                  <li>Implemented boundary-aware skill scoring, seniority filtering, and cross-board URL/title deduplication.</li>
-                  <li>Verified core matching, RSS XML parsing, and deduplication logic with automated <code>node:test</code> assertions.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- Professional Project 3 -->
-          <article class="project-card" data-project-id="my-cookie-family" data-project-category="professional automation mobile">
-            <div class="project-body">
-              <div class="project-thumb-wrap" aria-label="My Cookie Family Selenium and Performance QA preview">
-                <span class="thumb-caption-pill">Web &amp; Mobile QA · POM</span>
-                <svg viewBox="0 0 420 156" role="img" aria-label="My Cookie Family 100 plus test cases, Selenium TestNG POM, Postman Swagger APIs, and JMeter load testing">
-                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
-                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
-                  <text x="26" y="34" fill="#34d399" font-size="10" font-weight="700" font-family="monospace">MY COOKIE FAMILY · TEST AUTOMATION MATRIX</text>
-                  <rect x="24" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#38bdf8"/>
-                  <text x="82" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Selenium POM</text>
-                  <text x="82" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">Java + TestNG</text>
-                  <rect x="152" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#3b82f6"/>
-                  <text x="210" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">API Validation</text>
-                  <text x="210" y="88" text-anchor="middle" fill="#60a5fa" font-size="8.5" font-family="monospace">Postman · Swagger</text>
-                  <rect x="280" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#34d399"/>
-                  <text x="338" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Performance</text>
-                  <text x="338" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">Apache JMeter</text>
-                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">100+ Test Cases · ~25% Manual Regression Effort Reduced · JIRA</text>
-                </svg>
-              </div>
-
-              <div class="project-header">
-                <div class="project-badges">
-                  <span class="scope-badge scope-pro">Professional · AIT</span>
-                  <span class="project-badge">Web &amp; Mobile QA</span>
-                </div>
-                <div class="project-title-row">
-                  <h3>My Cookie Family</h3>
-                  <span class="project-date">Sep 2025 – Nov 2025</span>
-                </div>
-              </div>
-
-              <div class="impact-callout">
-                <span class="impact-metric">100+ Test Cases · ~25% Manual Effort Reduced</span>
-                <span class="impact-detail">Selenium TestNG POM regression, Postman/Swagger APIs &amp; JMeter load tests</span>
-              </div>
-
-              <p class="project-summary">
-                Manual and automated testing across web and mobile task/event management workflows, combining Selenium POM regression, API checks, and JMeter performance testing.
-              </p>
-
-              <div class="chip-list chip-list-subtle">
-                <span class="chip">Selenium WebDriver</span>
-                <span class="chip">TestNG</span>
-                <span class="chip">POM</span>
-                <span class="chip">Postman</span>
-                <span class="chip">JMeter</span>
-                <span class="chip">JIRA</span>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="project-actions">
-                <button class="details-btn" type="button" data-project-open="my-cookie-family">
-                  <span>View Details</span>
-                  <span aria-hidden="true">↗</span>
-                </button>
-                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-cookie-family">
-                  <span>QA &amp; Architecture Notes</span>
-                  <span class="toggle-chevron" aria-hidden="true">▾</span>
-                </button>
-                <a class="footer-link" href="#automation-showcase">Selenium POM →</a>
-              </div>
-              <div class="project-notes" id="notes-cookie-family" hidden>
-                <ul class="project-points">
-                  <li>Designed and executed 100+ test cases covering smoke, sanity, functional, UI/UX, and end-to-end release cycles.</li>
-                  <li>Built Selenium WebDriver scripts using Core Java, TestNG, and Page Object Model (POM) to reduce repetitive regression effort by ~25%.</li>
-                  <li>Executed API validation with Postman &amp; Swagger and performance/load testing via Apache JMeter.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- Professional Project 4 -->
-          <article class="project-card" data-project-id="gear-giver" data-project-category="professional mobile">
-            <div class="project-body">
-              <div class="project-thumb-wrap" aria-label="Gear Giver Mobile App End-to-End QA preview">
-                <span class="thumb-caption-pill">Mobile Application QA</span>
-                <svg viewBox="0 0 420 156" role="img" aria-label="Gear Giver mobile application functional, UI/UX, fee calculation, chat, and API validation flow">
-                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
-                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
-                  <text x="26" y="34" fill="#38bdf8" font-size="10" font-weight="700" font-family="monospace">GEAR GIVER · MOBILE E2E TEST COVERAGE</text>
-                  <rect x="24" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#38bdf8"/>
-                  <text x="82" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">App Flows</text>
-                  <text x="82" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">Donate · Search · Cart</text>
-                  <rect x="152" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#34d399"/>
-                  <text x="210" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Fee &amp; Checkout</text>
-                  <text x="210" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">Handling + Shipping</text>
-                  <rect x="280" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#c084fc"/>
-                  <text x="338" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Realtime Sync</text>
-                  <text x="338" y="88" text-anchor="middle" fill="#c084fc" font-size="8.5" font-family="monospace">Chat · Push · Postman</text>
-                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">Functional · UI/UX · Payment Validation · Cross-Device Verification</text>
-                </svg>
-              </div>
-
-              <div class="project-header">
-                <div class="project-badges">
-                  <span class="scope-badge scope-pro">Professional · AIT</span>
-                  <span class="project-badge">Mobile App QA</span>
-                </div>
-                <div class="project-title-row">
-                  <h3>Gear Giver</h3>
-                  <span class="project-date">Oct 2025 – Dec 2025</span>
-                </div>
-              </div>
-
-              <div class="impact-callout">
-                <span class="impact-metric">End-to-End Mobile &amp; Payment QA</span>
-                <span class="impact-detail">Functional, UI/UX, payment fee validation, real-time chat &amp; API checks</span>
-              </div>
-
-              <p class="project-summary">
-                Comprehensive mobile application testing for a sports-gear donation platform covering functional, UI/UX, payment calculation, notification, and end-to-end workflows.
-              </p>
-
-              <div class="chip-list chip-list-subtle">
-                <span class="chip">Mobile Testing</span>
-                <span class="chip">Functional QA</span>
-                <span class="chip">UI/UX Testing</span>
-                <span class="chip">Postman</span>
-                <span class="chip">JIRA</span>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="project-actions">
-                <button class="details-btn" type="button" data-project-open="gear-giver">
-                  <span>View Details</span>
-                  <span aria-hidden="true">↗</span>
-                </button>
-                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-gear-giver">
-                  <span>QA &amp; Architecture Notes</span>
-                  <span class="toggle-chevron" aria-hidden="true">▾</span>
-                </button>
-                <a class="footer-link" href="#experience">Role Context →</a>
-              </div>
-              <div class="project-notes" id="notes-gear-giver" hidden>
-                <ul class="project-points">
-                  <li>Conducted functional and UI/UX testing across donation, search, cart, chat, and equipment request flows.</li>
-                  <li>Validated payment workflows, handling fees, shipping charges, real-time chat delivery, and push notifications alongside Postman API checks.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
-          <!-- Professional Project 5 -->
-          <article class="project-card" data-project-id="design-workflow-utility" data-project-category="professional automation">
-            <div class="project-body">
-              <div class="project-thumb-wrap" aria-label="Design Workflow Automation Utility pipeline preview">
-                <span class="thumb-caption-pill">Python CLI &amp; GUI Tooling</span>
-                <svg viewBox="0 0 420 156" role="img" aria-label="Python batch image processing, Pillow resizing, Tkinter GUI, and Adobe CLI integration improving efficiency by 30 percent">
-                  <rect x="0" y="0" width="420" height="156" fill="#070f1e"/>
-                  <rect x="12" y="12" width="396" height="132" rx="10" fill="#0b1629" stroke="#1e3a5f"/>
-                  <text x="26" y="34" fill="#34d399" font-size="10" font-weight="700" font-family="monospace">DESIGN WORKFLOW AUTOMATION · PYTHON UTILITY</text>
-                  <rect x="24" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#38bdf8"/>
-                  <text x="82" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Batch Input</text>
-                  <text x="82" y="88" text-anchor="middle" fill="#38bdf8" font-size="8.5" font-family="monospace">Tkinter Drag/Drop</text>
-                  <rect x="152" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#3b82f6"/>
-                  <text x="210" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Pillow Engine</text>
-                  <text x="210" y="88" text-anchor="middle" fill="#60a5fa" font-size="8.5" font-family="monospace">Resize &amp; Convert</text>
-                  <rect x="280" y="48" width="116" height="56" rx="8" fill="#10203a" stroke="#34d399"/>
-                  <text x="338" y="72" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-weight="700" font-family="system-ui,sans-serif">Output Gain</text>
-                  <text x="338" y="88" text-anchor="middle" fill="#34d399" font-size="8.5" font-family="monospace">+30% Efficiency</text>
-                  <text x="24" y="128" fill="#94a3b8" font-size="9.5" font-family="monospace">Python CLI Automation · Batch Rename · Adobe Integration · Git</text>
-                </svg>
-              </div>
-
-              <div class="project-header">
-                <div class="project-badges">
-                  <span class="scope-badge scope-pro">Professional · Amman Graphics</span>
-                  <span class="project-badge">Python Tooling</span>
-                </div>
-                <div class="project-title-row">
-                  <h3>Design Workflow Automation Utility</h3>
-                  <span class="project-date">Sep 2024 – May 2025</span>
-                </div>
-              </div>
-
-              <div class="impact-callout">
-                <span class="impact-metric">30% Workflow Efficiency Gain</span>
-                <span class="impact-detail">Python batch CLI automation + Pillow/Tkinter drag-and-drop GUI tool</span>
-              </div>
-
-              <p class="project-summary">
-                Internal Python automation utility and CLI integration scripts developed at Amman Graphics to replace repetitive manual image resizing and batch file conversion.
-              </p>
-
-              <div class="chip-list chip-list-subtle">
-                <span class="chip">Python</span>
-                <span class="chip">Pillow</span>
-                <span class="chip">Tkinter</span>
-                <span class="chip">CLI Tools</span>
-                <span class="chip">Git</span>
-              </div>
-            </div>
-
-            <div class="project-footer">
-              <div class="project-actions">
-                <button class="details-btn" type="button" data-project-open="design-workflow-utility">
-                  <span>View Details</span>
-                  <span aria-hidden="true">↗</span>
-                </button>
-                <button class="notes-toggle" type="button" aria-expanded="false" aria-controls="notes-amman-tool">
-                  <span>QA &amp; Architecture Notes</span>
-                  <span class="toggle-chevron" aria-hidden="true">▾</span>
-                </button>
-                <a class="footer-link" href="#experience">Experience →</a>
-              </div>
-              <div class="project-notes" id="notes-amman-tool" hidden>
-                <ul class="project-points">
-                  <li>Automated repetitive image resizing, batch renaming, and format conversion tasks, improving workflow efficiency by 30%.</li>
-                  <li>Built an internal drag-and-drop Tkinter + Pillow utility integrated with Adobe workflows via CLI scripting and managed in Git.</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-
-      <!-- Interactive Project Details Modal -->
-      <div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
-        <div class="project-modal-backdrop" data-close-project-modal="true"></div>
-        <div class="project-modal-dialog" role="document">
-          <div class="project-modal-head">
-            <div class="project-modal-meta">
-              <div class="project-badges" id="projectModalBadges"></div>
-              <div class="project-modal-title-row">
-                <h3 id="projectModalTitle">Project Details</h3>
-                <span class="project-date" id="projectModalDate"></span>
-              </div>
-            </div>
-            <button class="project-modal-close" id="projectModalClose" type="button" aria-label="Close project details">✕</button>
-          </div>
-
-          <div class="project-modal-scroll">
-            <div class="project-modal-visual">
-              <div class="project-modal-preview" id="projectModalPreview"></div>
-              <div class="impact-callout modal-achievements-banner">
-                <span class="impact-metric" id="projectModalImpactTitle">Verified Scope</span>
-                <span class="impact-detail" id="projectModalAchievements"></span>
-              </div>
-            </div>
-
-            <div class="project-modal-grid">
-              <div class="modal-block">
-                <h4>Project Overview</h4>
-                <p id="projectModalOverview"></p>
-              </div>
-              <div class="modal-block">
-                <h4>My Role &amp; Responsibilities</h4>
-                <p id="projectModalRole"></p>
-              </div>
-              <div class="modal-block">
-                <h4>Testing Approach</h4>
-                <p id="projectModalApproach"></p>
-              </div>
-              <div class="modal-block">
-                <h4>Automation Framework</h4>
-                <p id="projectModalFramework"></p>
-              </div>
-              <div class="modal-block modal-block-wide">
-                <h4>Test Scenarios Covered</h4>
-                <ul class="modal-list" id="projectModalScenarios"></ul>
-              </div>
-              <div class="modal-block modal-block-wide">
-                <h4>Challenges &amp; Solutions</h4>
-                <p id="projectModalChallenges"></p>
-              </div>
-            </div>
-
-            <div class="modal-tech-wrap">
-              <h4>Technologies Used</h4>
-              <div class="chip-list" id="projectModalTech"></div>
-            </div>
-          </div>
-
-          <div class="project-modal-foot">
-            <span class="modal-privacy-note" id="projectModalPrivacyNote">Sanitized architecture view (proprietary client assets excluded).</span>
-            <div class="project-modal-links">
-              <a class="btn btn-secondary btn-sm" id="projectModalLink" href="#automation-showcase">Related Showcase →</a>
-              <button class="btn btn-primary btn-sm" type="button" data-close-project-modal="true">Close</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Automation Testing Showcase -->
-    <section class="section" id="automation-showcase">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-tag">FRAMEWORK ENGINEERING</p>
-            <h2>Automation Testing Showcase</h2>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Automation showcase tabs">
-            <button class="filter-btn active" type="button" data-showcase-tab="selenium" role="tab" aria-selected="true">Selenium Java + TestNG</button>
-            <button class="filter-btn" type="button" data-showcase-tab="playwright" role="tab" aria-selected="false">Playwright JS</button>
-            <button class="filter-btn" type="button" data-showcase-tab="jenkins" role="tab" aria-selected="false">Jenkins CI/CD &amp; Reports</button>
-          </div>
-        </div>
-
-        <!-- Selenium Panel -->
-        <div class="showcase-panel" data-showcase-panel="selenium">
-          <div class="showcase-grid">
-            <div class="panel-card">
-              <h3>Selenium POM Architecture</h3>
-              <p class="panel-desc">Modular Page Object Model separating driver lifecycle, reusable page locators, explicit waits, and TestNG assertions.</p>
-              <pre class="code-block"><code>src/
-├── main/java/
-│   ├── base/BaseTest.java        # WebDriver setup, waits &amp; teardown
-│   └── pages/
-│       ├── LoginPage.java        # @FindBy locators + page actions
-│       └── DashboardPage.java    # Post-login assertions
-└── test/java/
-    ├── tests/RegressionTest.java # TestNG @Test suites
-    └── resources/testng.xml      # Suite &amp; parallel runner</code></pre>
-            </div>
-
-            <div class="panel-card">
-              <div class="panel-head-row">
-                <h3>Java + TestNG Code Sample</h3>
-                <span class="sanitized-pill">Sanitized Pattern</span>
-              </div>
-              <pre class="code-block"><code>public class LoginPage {
-  private final WebDriver driver;
-  private final WebDriverWait wait;
-  private final By emailInput = By.id("email");
-  private final By submitBtn  = By.cssSelector("button[type='submit']");
-
-  public LoginPage(WebDriver driver) {
-    this.driver = driver;
-    this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-  }
-
-  public void loginAs(String email, String pass) {
-    wait.until(ExpectedConditions.visibilityOfElementLocated(emailInput)).sendKeys(email);
-    driver.findElement(By.id("password")).sendKeys(pass);
-    driver.findElement(submitBtn).click();
-  }
-}</code></pre>
-            </div>
-          </div>
-
-          <div class="report-preview report-dashboard">
-            <div class="report-head">
-              <div>
-                <span class="report-kicker">VERIFIED EXECUTION TELEMETRY</span>
-                <h3>Automation Execution Report Dashboard</h3>
-              </div>
-              <span class="report-status pass">CI &amp; SUITE VERIFIED</span>
-            </div>
-            <div class="report-suite-bars" aria-label="Verified test suite summaries">
-              <div class="suite-bar-card">
-                <div class="suite-bar-top">
-                  <strong>Portfolio Node &amp; Playwright CI</strong>
-                  <span class="suite-badge pass">DOM + E2E Gate</span>
-                </div>
-                <div class="suite-track"><span class="suite-fill" style="--fill: 100%"></span></div>
-                <p>4/4 <code>node:test</code> checks + Playwright Chromium checks (375px mobile overflow, PDF download, filters, theme).</p>
-              </div>
-              <div class="suite-bar-card">
-                <div class="suite-bar-top">
-                  <strong>Software Tester Job-Finder Agent</strong>
-                  <span class="suite-badge pass">8 / 8 Unit Checks</span>
-                </div>
-                <div class="suite-track"><span class="suite-fill" style="--fill: 100%"></span></div>
-                <p>Automated Node.js test runner + Playwright scraping pipeline with deduplication &amp; scheduled runs.</p>
-              </div>
-              <div class="suite-bar-card">
-                <div class="suite-bar-top">
-                  <strong>My Cookie Family Regression Suite</strong>
-                  <span class="suite-badge info">100+ Test Cases</span>
-                </div>
-                <div class="suite-track"><span class="suite-fill" style="--fill: 88%"></span></div>
-                <p>Selenium WebDriver + TestNG POM smoke &amp; regression profiles with SoftAssert &amp; failure screenshots (~25% effort saved).</p>
-              </div>
-            </div>
-            <div class="report-grid">
-              <div class="report-box">
-                <span class="report-label">Suite Runner</span>
-                <strong>testng.xml (Smoke &amp; Regression)</strong>
-                <p>Groups functional, login, dashboard, and API integration checks into Maven profiles (<code>mvn test</code>).</p>
-              </div>
-              <div class="report-box">
-                <span class="report-label">Assertions &amp; Artifacts</span>
-                <strong>SoftAssert + Failure Screenshots</strong>
-                <p>Captures screenshots on test failures and writes HTML execution summaries in <code>target/surefire-reports</code>.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Playwright Panel -->
-        <div class="showcase-panel hidden" data-showcase-panel="playwright">
-          <div class="showcase-grid">
-            <div class="panel-card">
-              <h3>Playwright JS Architecture</h3>
-              <p class="panel-desc">Fast browser automation with built-in auto-waiting, role-based locators, trace-on-retry, and CI HTML reporting.</p>
-              <pre class="code-block"><code>├── playwright.config.js    # Base URL, trace: on-first-retry, webServer
-├── tests/
-│   ├── portfolio.spec.js   # Real E2E specs for this portfolio
-│   └── filters.spec.js     # Accessibility &amp; state checks
-└── .github/workflows/
-    └── ci-pages.yml        # Runs Playwright Chromium on every push</code></pre>
-            </div>
-
-            <div class="panel-card">
-              <div class="panel-head-row">
-                <h3>Real Playwright E2E Spec (From This Portfolio)</h3>
-                <span class="sanitized-pill">Live in GitHub Actions</span>
-              </div>
-              <pre class="code-block"><code>test('filters skill cards and expands QA notes', async ({ page }) => {
-  await page.goto('/');
-  await page.getByRole('tab', { name: 'AI Testing' }).click();
-  await expect(page.locator('#skillsGrid .skill-card:visible')).toHaveCount(1);
-
-  const toggle = page.locator('#projectsGrid .notes-toggle').first();
-  await toggle.click();
-  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
-});</code></pre>
-            </div>
-          </div>
-
-          <div class="report-preview">
-            <div class="report-head">
-              <h3>Playwright HTML Report &amp; CI Integration</h3>
-              <span class="report-status pass">VERIFIED IN GITHUB ACTIONS</span>
-            </div>
-            <div class="report-grid">
-              <div class="report-box">
-                <span class="report-label">Live E2E Suite</span>
-                <strong>Chromium Headless + Trace Viewer</strong>
-                <p>Every push to <code>main</code> runs <code>npm test</code> and <code>npx playwright test</code> in GitHub Actions before deploying to GitHub Pages.</p>
-              </div>
-              <div class="report-box">
-                <span class="report-label">Artifact Output</span>
-                <strong>playwright-report/index.html</strong>
-                <p>Uploads trace bundles and HTML test reports as build artifacts on every CI run for debugging flaky selectors.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Jenkins CI/CD Panel -->
-        <div class="showcase-panel hidden" data-showcase-panel="jenkins">
-          <div class="showcase-grid">
-            <div class="panel-card">
-              <div class="panel-head-row">
-                <h3>Jenkins Declarative Pipeline Example</h3>
-                <span class="sanitized-pill">Sanitized Jenkinsfile</span>
-              </div>
-              <pre class="code-block"><code>pipeline {
-  agent any
-  stages {
-    stage('Checkout') { steps { git branch: 'main', url: 'REPO_URL' } }
-    stage('Build &amp; Unit Tests') { steps { sh 'mvn clean test -Dgroups=smoke' } }
-    stage('Playwright E2E') { steps { sh 'npx playwright test' } }
-  }
-  post {
-    always {
-      publishHTML(target: [
-        reportDir: 'playwright-report',
-        reportFiles: 'index.html',
-        reportName: 'QA Automation Report'
-      ])
-    }
-  }
-}</code></pre>
-            </div>
-
-            <div class="panel-card">
-              <h3>CI Execution Stage Flow</h3>
-              <p class="panel-desc">Automated quality gates executed on pull requests and scheduled regression builds.</p>
-              <ol class="pipeline-stages">
-                <li><strong>1. Source Checkout</strong> — Pulls latest branch via Git / GitHub webhook trigger.</li>
-                <li><strong>2. Dependency &amp; Build</strong> — Resolves Maven (<code>pom.xml</code>) or Node dependencies.</li>
-                <li><strong>3. Automated Test Suites</strong> — Runs TestNG Selenium &amp; Playwright headless browser checks.</li>
-                <li><strong>4. Report Archiving</strong> — Publishes TestNG &amp; Playwright HTML reports for team triage.</li>
-              </ol>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- API & Database Testing Showcase -->
-    <section class="section section-alt" id="api-showcase">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-tag">BACKEND &amp; DATA QUALITY</p>
-            <h2>API &amp; SQL Database Testing Showcase</h2>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="API showcase tabs">
-            <button class="filter-btn active" type="button" data-api-tab="restassured" role="tab" aria-selected="true">REST Assured (CRUD)</button>
-            <button class="filter-btn" type="button" data-api-tab="postman" role="tab" aria-selected="false">Postman Collections</button>
-            <button class="filter-btn" type="button" data-api-tab="sql" role="tab" aria-selected="false">SQL DB Validation</button>
-          </div>
-        </div>
-
-        <div class="showcase-panel" data-api-panel="restassured">
-          <div class="showcase-grid">
-            <div class="panel-card">
-              <div class="panel-head-row">
-                <h3>REST Assured: GET, POST, PUT &amp; DELETE</h3>
-                <span class="sanitized-pill">Sanitized Example</span>
-              </div>
-              <pre class="code-block"><code>// POST -> Extract ID -> GET -> PUT -> DELETE
-String id = given()
-  .contentType(ContentType.JSON)
-  .body("{\"title\":\"Regression Run\",\"status\":\"OPEN\"}")
-.when().post("/api/v1/tickets")
-.then().statusCode(201).body("status", equalTo("OPEN"))
-  .extract().path("id");
-
-given().when().get("/api/v1/tickets/" + id)
-  .then().statusCode(200).body("id", equalTo(id));
-
-given().contentType(ContentType.JSON)
-  .body("{\"status\":\"VERIFIED\"}")
-.when().put("/api/v1/tickets/" + id)
-  .then().statusCode(200).body("status", equalTo("VERIFIED"));
-
-given().when().delete("/api/v1/tickets/" + id)
-  .then().statusCode(204);</code></pre>
-            </div>
-
-            <div class="panel-card">
-              <h3>API Validation Checklist</h3>
-              <ul class="check-list">
-                <li><strong>Status Codes:</strong> Positive (<code>200</code>, <code>201</code>, <code>204</code>) and negative auth/validation checks (<code>400</code>, <code>401</code>, <code>403</code>, <code>404</code>).</li>
-                <li><strong>Headers &amp; Auth:</strong> Content-Type, Bearer token expiration, and role-scoped access checks.</li>
-                <li><strong>JSON Body Assertions:</strong> Field types, nested object keys, pagination counts, and error schemas using REST Assured &amp; Swagger contracts.</li>
-                <li><strong>SOAP &amp; Enterprise Payloads:</strong> XML request/response verification for legacy ERP/utility integrations.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="showcase-panel hidden" data-api-panel="postman">
-          <div class="showcase-grid">
-            <div class="panel-card">
-              <div class="panel-head-row">
-                <h3>Postman Collection &amp; Test Assertions</h3>
-                <span class="sanitized-pill">Sanitized Script</span>
-              </div>
-              <pre class="code-block"><code>pm.test("Status code is 200 OK", () => {
-  pm.response.to.have.status(200);
-});
-
-pm.test("Response JSON contains valid ticket fields", () => {
-  const data = pm.response.json();
-  pm.expect(data).to.have.property("id");
-  pm.expect(data.status).to.be.oneOf(["OPEN", "VERIFIED"]);
-  pm.environment.set("ticket_id", data.id);
-});</code></pre>
-            </div>
-
-            <div class="panel-card">
-              <h3>Collection Coverage Matrix</h3>
-              <div class="mini-table" role="region" aria-label="Postman CRUD coverage">
-                <div class="mini-row mini-head"><span>Method</span><span>Endpoint Pattern</span><span>Validation Focus</span></div>
-                <div class="mini-row"><span><code>GET</code></span><span><code>/api/v1/resource</code></span><span>200 OK, schema, filters, latency</span></div>
-                <div class="mini-row"><span><code>POST</code></span><span><code>/api/v1/resource</code></span><span>201 Created, payload validation</span></div>
-                <div class="mini-row"><span><code>PUT</code></span><span><code>/api/v1/resource/{id}</code></span><span>200 OK, state update &amp; idempotency</span></div>
-                <div class="mini-row"><span><code>DELETE</code></span><span><code>/api/v1/resource/{id}</code></span><span>204 No Content, subsequent 404 check</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="showcase-panel hidden" data-api-panel="sql">
-          <div class="showcase-grid">
-            <div class="panel-card">
-              <div class="panel-head-row">
-                <h3>SQL Database Verification</h3>
-                <span class="sanitized-pill">Sanitized Query</span>
-              </div>
-              <pre class="code-block"><code>-- Verify UI/API state persisted accurately in SQL / SQLite
-SELECT t.ticket_id, t.status, t.updated_at, u.role
-FROM service_tickets t
-JOIN users u ON t.assigned_to = u.user_id
-WHERE t.ticket_id = :created_ticket_id
-  AND t.status = 'VERIFIED';</code></pre>
-            </div>
-
-            <div class="panel-card">
-              <h3>Database QA Checks Applied</h3>
-              <ul class="check-list">
-                <li><strong>UI-to-DB Parity:</strong> Confirming form submissions and API <code>POST/PUT</code> updates persist exact values and timestamps.</li>
-                <li><strong>Referential Integrity:</strong> Validating foreign-key relationships, soft deletes, and orphan-record prevention.</li>
-                <li><strong>Boundary &amp; Null Handling:</strong> Checking duplicate-record constraints, SQLite local store behavior, and query filters.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- AI & Security Testing Showcase -->
-    <section class="section" id="ai-security">
-      <div class="container">
-        <p class="section-tag">SPECIALIZED QA CAPABILITIES</p>
-        <h2>AI &amp; Security Testing Showcase</h2>
-        <p class="section-intro">All examples below are sanitized patterns representing real testing methodologies—no client credentials, customer data, or proprietary payloads are exposed.</p>
-
-        <div class="two-col-grid">
-          <article class="panel-card">
-            <div class="panel-head-row">
-              <h3>Voice AI, Agentic AI &amp; LLM Validation</h3>
-              <span class="project-badge">AI QA</span>
-            </div>
-            <ul class="check-list">
-              <li><strong>Voice AI Testing:</strong> End-to-end verification of automated reminder call triggers, speech-to-intent routing, timeout/silence handling, and fallback prompts.</li>
-              <li><strong>Agentic AI Workflows:</strong> Validating multi-step tool orchestration, API handoffs, and state transitions across integrated enterprise systems.</li>
-              <li><strong>Intent Accuracy Testing:</strong> Evaluating paraphrases, ambiguous phrasing, and negative/out-of-scope inputs against expected intent classification.</li>
-              <li><strong>LLM Response &amp; Hallucination Checks:</strong> Verifying groundedness against retrieved account/system data, detecting fabricated fields, and enforcing safe fallback responses.</li>
-            </ul>
-          </article>
-
-          <article class="panel-card">
-            <div class="panel-head-row">
-              <h3>Burp Suite &amp; API Security Assessment</h3>
-              <span class="project-badge">Security QA</span>
-            </div>
-            <ul class="check-list">
-              <li><strong>SQL Injection (SQLi):</strong> Intercepting login, search, and query parameters in Burp Repeater/Intruder to verify parameterized queries and input sanitization.</li>
-              <li><strong>Cross-Site Scripting (XSS):</strong> Testing reflected and stored script payloads across form inputs and chat/dashboard outputs for proper escaping.</li>
-              <li><strong>Authentication &amp; Session Checks:</strong> Verifying token expiration, invalid/tampered session rejection, and secure error handling without stack-trace leaks.</li>
-              <li><strong>RBAC &amp; API Authorization:</strong> Checking role-based access boundaries and horizontal/vertical privilege escalation across protected endpoints.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- GitHub Integration -->
-    <section class="section section-alt" id="github">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-tag">OPEN SOURCE &amp; CODE</p>
-            <h2>GitHub Repositories</h2>
-          </div>
-          <a class="btn btn-secondary" href="https://github.com/Mohannagaraj17" target="_blank" rel="noopener noreferrer">github.com/Mohannagaraj17 →</a>
-        </div>
-
-        <div class="two-col-grid">
-          <article class="repo-card">
-            <div class="repo-head">
-              <h3>software-tester-job-agent</h3>
-              <span class="lang-pill">JavaScript · Node.js</span>
-            </div>
-            <p>
-              Zero-dependency Node.js job-hunting agent that aggregates Software Tester, QA Automation, and SDET openings from public job APIs and ATS boards, scores matches against resume skills, and outputs HTML/CSV/JSON reports.
-            </p>
-            <div class="chip-list chip-list-subtle">
-              <span class="chip">Node.js</span>
+            <div class="chip-list">
+              <span class="chip">Selenium WebDriver</span>
               <span class="chip">Playwright</span>
-              <span class="chip">REST APIs</span>
-              <span class="chip">node:test</span>
-            </div>
-            <div class="repo-links">
-              <a href="https://github.com/Mohannagaraj17/software-tester-job-agent" target="_blank" rel="noopener noreferrer">Repository →</a>
-              <a href="https://github.com/Mohannagaraj17/software-tester-job-agent#readme" target="_blank" rel="noopener noreferrer">README Docs →</a>
+              <span class="chip">TestNG</span>
+              <span class="chip">Page Object Model (POM)</span>
+              <span class="chip">Core Java</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML &amp; CSS</span>
             </div>
           </article>
 
-          <article class="repo-card">
-            <div class="repo-head">
-              <h3>mohan-qa-portfolio</h3>
-              <span class="lang-pill">HTML · CSS · JS · Playwright</span>
+          <article class="doodle-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon" aria-hidden="true">🔌</span>
+              <h3>API &amp; Web Services</h3>
             </div>
-            <p>
-              Responsive SDET portfolio website featuring interactive skill/project filters, dark/light theme support, Playwright E2E tests, Node unit tests, and automated GitHub Actions deployment to GitHub Pages.
-            </p>
-            <div class="chip-list chip-list-subtle">
-              <span class="chip">HTML5 / CSS3</span>
-              <span class="chip">JavaScript</span>
-              <span class="chip">Playwright E2E</span>
+            <div class="chip-list">
+              <span class="chip">Postman</span>
+              <span class="chip">Swagger</span>
+              <span class="chip">REST Assured</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">SOAP</span>
+              <span class="chip">JSON / Payload Checks</span>
+            </div>
+          </article>
+
+          <article class="doodle-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon" aria-hidden="true">🔒</span>
+              <h3>Performance &amp; Security</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Apache JMeter</span>
+              <span class="chip">Load &amp; Stress Testing</span>
+              <span class="chip">Burp Suite</span>
+              <span class="chip">SQL Injection (SQLi)</span>
+              <span class="chip">XSS</span>
+              <span class="chip">Authentication &amp; RBAC</span>
+            </div>
+          </article>
+
+          <article class="doodle-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon" aria-hidden="true">🚀</span>
+              <h3>CI/CD &amp; Tracking</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Jenkins</span>
+              <span class="chip">Maven</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
               <span class="chip">GitHub Actions</span>
+              <span class="chip">JIRA</span>
+              <span class="chip">Google Sheets</span>
             </div>
-            <div class="repo-links">
-              <a href="https://github.com/Mohannagaraj17/mohan-qa-portfolio" target="_blank" rel="noopener noreferrer">Repository →</a>
-              <a href="https://github.com/Mohannagaraj17/mohan-qa-portfolio#readme" target="_blank" rel="noopener noreferrer">README Docs →</a>
+          </article>
+
+          <article class="doodle-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon" aria-hidden="true">🤖</span>
+              <h3>AI &amp; Emerging QA</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Voice AI Testing</span>
+              <span class="chip">Call &amp; IVR Flows</span>
+              <span class="chip">Agentic AI</span>
+              <span class="chip">AI Assistant</span>
+              <span class="chip">External Chatbots</span>
+              <span class="chip">LLM Intent Validation</span>
+            </div>
+          </article>
+
+          <article class="doodle-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-badge-icon" aria-hidden="true">📋</span>
+              <h3>Testing &amp; Methods</h3>
+            </div>
+            <div class="chip-list">
+              <span class="chip">Manual &amp; Functional</span>
+              <span class="chip">Regression &amp; Smoke</span>
+              <span class="chip">Sanity &amp; Integration</span>
+              <span class="chip">E2E &amp; Cross-Browser</span>
+              <span class="chip">Mobile &amp; UI/UX</span>
+              <span class="chip">SDLC / STLC</span>
+              <span class="chip">Agile-Scrum</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Experience & Education -->
-    <section class="section" id="experience">
+    <!-- Experience -->
+    <section class="band band-alt" id="experience">
       <div class="container">
-        <p class="section-tag">CAREER TIMELINE</p>
-        <h2>Experience &amp; Education</h2>
+        <span class="section-eyebrow">career</span>
+        <h2 class="section-title underline-doodle">Experience</h2>
 
         <div class="timeline">
           <article class="timeline-item">
             <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-card">
+            <div class="doodle-card timeline-card">
               <div class="timeline-head">
                 <div>
-                  <h3>Software Test Engineer</h3>
-                  <p class="company">App Innovation Technologies (AIT) · Coimbatore, India</p>
+                  <h3 class="timeline-company">App Innovation Technologies (AIT) — Coimbatore</h3>
+                  <p class="timeline-role">Software Test Engineer</p>
                 </div>
-                <span class="time-badge">Sep 2025 – Dec 2026</span>
+                <span class="time-pill">Sep 2025 – Dec 2026</span>
               </div>
-              <ul>
-                <li>Manual &amp; automated testing across web, mobile, and AI platforms (functional, regression, smoke, sanity, cross-browser, E2E).</li>
-                <li>Developed Selenium WebDriver (Core Java, TestNG, POM) and Playwright (JS) automation suites integrated with Jenkins CI/CD.</li>
-                <li>Validated REST/SOAP APIs (Postman, Swagger, REST Assured), SQL queries, Voice/Agentic AI &amp; LLM accuracy, JMeter load tests, and Burp Suite security checks.</li>
+              <ul class="timeline-list">
+                <li>Designed and executed <strong>200+ test cases and automated regression scripts</strong> using Selenium WebDriver (Core Java, TestNG, POM) and Playwright (JavaScript) across web, mobile, and cross-browser E2E workflows.</li>
+                <li>Tested <strong>Voice AI, Agentic AI, AI Assistant, and external chatbot platforms</strong>, validating LLM responses, intent accuracy, and Oracle, SAP, NorthStar, Jomar, AUS, and Dispatcher 360 integrations.</li>
+                <li>Integrated regression suites into <strong>Jenkins CI/CD</strong> pipelines (Maven, Git, GitHub), executed REST/SOAP checks (Postman, Swagger, REST Assured), conducted <strong>Burp Suite</strong> security checks, and ran <strong>Apache JMeter</strong> load tests simulating <strong>500+ concurrent users</strong>.</li>
               </ul>
             </div>
           </article>
 
           <article class="timeline-item">
             <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-card">
+            <div class="doodle-card timeline-card">
               <div class="timeline-head">
                 <div>
-                  <h3>Designing Engineer (Python Automation)</h3>
-                  <p class="company">Amman Graphics · Tiruppur, India</p>
+                  <h3 class="timeline-company">Amman Graphics — Tiruppur</h3>
+                  <p class="timeline-role">Designing Engineer (Python Automation)</p>
                 </div>
-                <span class="time-badge">Sep 2024 – May 2025</span>
+                <span class="time-pill">Sep 2024 – May 2025</span>
               </div>
-              <ul>
-                <li>Developed Python scripts to automate repetitive image resizing, batch renaming, and file conversion, improving workflow efficiency by 30%.</li>
-                <li>Built an internal Pillow + Tkinter drag-and-drop desktop tool integrated with Adobe CLI workflows, Agile task tracking, and Git.</li>
+              <ul class="timeline-list">
+                <li>Developed Python automation scripts for batch image resizing, renaming, and file format conversion, improving team workflow efficiency by <strong>30%</strong>.</li>
+                <li>Built an internal Pillow + Tkinter drag-and-drop desktop tool integrated with Adobe CLI workflows and maintained under Git version control.</li>
               </ul>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="timeline-item">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-card">
-              <div class="timeline-head">
-                <div>
-                  <h3>B.E. Computer Science and Engineering</h3>
-                  <p class="company">V.S.B. College of Engineering Technical Campus · Coimbatore</p>
-                </div>
-                <span class="time-badge">2020 – 2024 · Grade A</span>
+    <!-- Projects (3x2 Grid matching Reference Site) -->
+    <section class="band" id="projects">
+      <div class="container">
+        <span class="section-eyebrow">recent work</span>
+        <h2 class="section-title underline-doodle">Projects</h2>
+
+        <div class="projects-filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-tab active" type="button" role="tab" aria-selected="true" data-project-filter="all">All Projects (6)</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-project-filter="professional">Professional</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-project-filter="personal">Open Source</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-project-filter="automation">Automation</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 1: PowerConnect AI -->
+          <article class="doodle-card project-card" data-project-id="powerconnect-ai" data-project-category="professional automation">
+            <div class="project-banner banner-peach">
+              <span class="project-banner-tag">Professional · AIT</span>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#231a14" stroke-width="2.5" aria-hidden="true">
+                <rect x="8" y="10" width="32" height="22" rx="6" fill="#ffffff"/>
+                <path d="M16 32 L12 40 L24 32"/>
+                <circle cx="19" cy="21" r="2.2" fill="#231a14"/>
+                <circle cx="29" cy="21" r="2.2" fill="#231a14"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">PowerConnect AI</h3>
+              <p class="project-meta">AI &amp; Utility QA · 200+ Tests · 500+ JMeter Users</p>
+              <p class="project-desc">
+                End-to-end manual, automation, API, performance, and security QA across Voice AI, Agentic AI, chatbots, and Oracle/SAP/NorthStar/Jomar/AUS workflows.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Selenium</span>
+                <span class="chip">Playwright</span>
+                <span class="chip">REST Assured</span>
+                <span class="chip">Burp Suite</span>
+                <span class="chip">JMeter</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-project-open="powerconnect-ai">View Details</button>
               </div>
             </div>
+          </article>
+
+          <!-- 2: Software Tester Job-Finder Agent -->
+          <article class="doodle-card project-card" data-project-id="job-finder-agent" data-project-category="personal automation">
+            <div class="project-banner banner-sage">
+              <span class="project-banner-tag">Open Source · GitHub</span>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#231a14" stroke-width="2.5" aria-hidden="true">
+                <circle cx="21" cy="21" r="11" fill="#ffffff"/>
+                <line x1="29" y1="29" x2="40" y2="40" stroke-linecap="round" stroke-width="3.5"/>
+                <path d="M16 21 L20 25 L27 17" stroke="#c9623b" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Software Tester Job-Finder Agent</h3>
+              <p class="project-meta">Open Source · Node.js + Playwright · 8/8 Tests</p>
+              <p class="project-desc">
+                Automated QA job discovery and resume-matching framework ingesting Greenhouse, Lever, AshbyHQ, and RSS feeds with Playwright scraping and <code>node:test</code> checks.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Playwright</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">node:test</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-project-open="job-finder-agent">View Details</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/Mohannagaraj17/software-tester-job-agent" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3: My Cookie Family -->
+          <article class="doodle-card project-card" data-project-id="my-cookie-family" data-project-category="professional automation">
+            <div class="project-banner banner-mustard">
+              <span class="project-banner-tag">Professional · AIT</span>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#231a14" stroke-width="2.5" aria-hidden="true">
+                <rect x="8" y="8" width="32" height="32" rx="8" fill="#ffffff"/>
+                <path d="M16 18 H32 M16 25 H28 M16 32 H24" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">My Cookie Family</h3>
+              <p class="project-meta">Web &amp; Mobile QA · 100+ Cases · ~25% Faster</p>
+              <p class="project-desc">
+                Designed 100+ test cases, built Selenium TestNG POM scripts cutting manual regression effort by ~25%, and validated APIs &amp; JMeter load stability.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Selenium</span>
+                <span class="chip">TestNG</span>
+                <span class="chip">POM</span>
+                <span class="chip">Postman</span>
+                <span class="chip">JMeter</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-project-open="my-cookie-family">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4: Gear Giver -->
+          <article class="doodle-card project-card" data-project-id="gear-giver" data-project-category="professional">
+            <div class="project-banner banner-sage">
+              <span class="project-banner-tag">Professional · AIT</span>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#231a14" stroke-width="2.5" aria-hidden="true">
+                <rect x="14" y="6" width="20" height="36" rx="5" fill="#ffffff"/>
+                <line x1="21" y1="36" x2="27" y2="36" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Gear Giver</h3>
+              <p class="project-meta">Mobile App QA · Payment &amp; Real-Time Chat</p>
+              <p class="project-desc">
+                Comprehensive mobile functional, UI/UX, and Postman API QA across donation, cart, handling-fee/shipping math, real-time chat, and push notifications.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Mobile Testing</span>
+                <span class="chip">UI/UX QA</span>
+                <span class="chip">Postman</span>
+                <span class="chip">JIRA</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-project-open="gear-giver">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5: Design Workflow Automation Utility -->
+          <article class="doodle-card project-card" data-project-id="design-workflow-utility" data-project-category="professional automation">
+            <div class="project-banner banner-peach">
+              <span class="project-banner-tag">Amman Graphics</span>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#231a14" stroke-width="2.5" aria-hidden="true">
+                <rect x="8" y="10" width="32" height="28" rx="6" fill="#ffffff"/>
+                <path d="M16 20 L22 25 L16 30" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="25" y1="30" x2="33" y2="30" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Design Workflow Automation Utility</h3>
+              <p class="project-meta">Python CLI &amp; GUI · +30% Efficiency</p>
+              <p class="project-desc">
+                Internal drag-and-drop Tkinter + Pillow batch image resizing and conversion desktop tool integrated with Adobe CLI workflows.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Python</span>
+                <span class="chip">Pillow</span>
+                <span class="chip">Tkinter</span>
+                <span class="chip">Git</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-project-open="design-workflow-utility">View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6: QA Portfolio & E2E Test Suite -->
+          <article class="doodle-card project-card" data-project-id="qa-portfolio-suite" data-project-category="personal automation">
+            <div class="project-banner banner-mustard">
+              <span class="project-banner-tag">Open Source · GitHub</span>
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#231a14" stroke-width="2.5" aria-hidden="true">
+                <path d="M16 18 L10 24 L16 30 M32 18 L38 24 L32 30 M26 14 L22 34" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">QA Portfolio &amp; E2E Test Suite</h3>
+              <p class="project-meta">Playwright E2E + node:test · CI Verified</p>
+              <p class="project-desc">
+                Responsive, themeable QA portfolio backed by automated Playwright Chromium E2E tests, unit assertions, and GitHub Actions CI checks.
+              </p>
+              <div class="chip-list">
+                <span class="chip">Playwright E2E</span>
+                <span class="chip">node:test</span>
+                <span class="chip">HTML/CSS/JS</span>
+                <span class="chip">GitHub Actions</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm" type="button" data-project-open="qa-portfolio-suite">View Details</button>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/Mohannagaraj17/mohan-qa-portfolio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="band band-alt" id="education">
+      <div class="container">
+        <span class="section-eyebrow">academics</span>
+        <h2 class="section-title underline-doodle">Education</h2>
+
+        <div class="edu-grid">
+          <article class="doodle-card edu-card">
+            <span class="edu-badge">2020 – 2024 · Grade A</span>
+            <h3>Bachelor of Engineering (B.E.) — Computer Science and Engineering</h3>
+            <p class="edu-sub">V.S.B. College of Engineering Technical Campus · Coimbatore, Tamil Nadu</p>
+          </article>
+
+          <article class="doodle-card edu-card">
+            <span class="edu-badge">Specialized QA &amp; Engineering Training</span>
+            <h3>Software Testing, Full Stack &amp; Database Foundations</h3>
+            <p class="edu-sub">Java &amp; Selenium (Genie Technologies) · Python Full Stack (GUVI) · NoSQL Workshop (Gateway Software Solutions)</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- Certifications -->
-    <section class="section section-alt" id="certifications">
+    <section class="band" id="certifications">
       <div class="container">
-        <p class="section-tag">VERIFIED CREDENTIALS</p>
-        <h2>Licenses &amp; Certifications</h2>
+        <span class="section-eyebrow">proof of work</span>
+        <h2 class="section-title underline-doodle">Certifications</h2>
 
         <div class="certs-grid">
-          <article class="cert-card has-thumb">
-            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/hf-fundamentals-llm.webp" data-cert-title="Fundamentals of LLMs – The LLM Course (Hugging Face, Dec 2026)" aria-label="Preview Fundamentals of LLMs certificate image">
+          <article class="doodle-card cert-card">
+            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/hf-fundamentals-llm.webp" data-cert-title="Fundamentals of LLMs – The LLM Course (Hugging Face, Dec 2026)" aria-label="Preview Fundamentals of LLMs certificate">
               <img src="assets/certs/hf-fundamentals-llm.webp" alt="Hugging Face Fundamentals of LLMs Certificate" loading="lazy" />
             </button>
             <span class="cert-issuer">Hugging Face</span>
             <h3>Fundamentals of LLMs – The LLM Course</h3>
             <p class="cert-meta">Completed Dec 2026</p>
             <div class="cert-actions">
-              <button class="cert-view-btn" type="button" data-cert-img="assets/certs/hf-fundamentals-llm.webp" data-cert-title="Fundamentals of LLMs – The LLM Course (Hugging Face, Dec 2026)">View Certificate</button>
-              <a href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener noreferrer">Verify Course →</a>
+              <button class="btn btn-primary btn-sm" type="button" data-cert-img="assets/certs/hf-fundamentals-llm.webp" data-cert-title="Fundamentals of LLMs – The LLM Course (Hugging Face, Dec 2026)">View Certificate</button>
+              <a class="cert-link" href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener noreferrer">Verify →</a>
             </div>
           </article>
 
-          <article class="cert-card has-thumb">
-            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/tau-intro-playwright.jpg" data-cert-title="Introduction to Playwright (TestAutomationU, Dec 2026 · ID: 328b777d)" aria-label="Preview Introduction to Playwright certificate image">
+          <article class="doodle-card cert-card">
+            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/tau-intro-playwright.jpg" data-cert-title="Introduction to Playwright (TestAutomationU, Dec 2026 · ID: 328b777d)" aria-label="Preview Introduction to Playwright certificate">
               <img src="assets/certs/tau-intro-playwright.jpg" alt="TestAutomationU Introduction to Playwright Certificate" loading="lazy" />
             </button>
-            <span class="cert-issuer">TestAutomationU (Applitools)</span>
+            <span class="cert-issuer">TestAutomationU</span>
             <h3>Introduction to Playwright</h3>
-            <p class="cert-meta">Completed Dec 2026 · ID: 328b777d</p>
+            <p class="cert-meta">Dec 2026 · ID: 328b777d</p>
             <div class="cert-actions">
-              <button class="cert-view-btn" type="button" data-cert-img="assets/certs/tau-intro-playwright.jpg" data-cert-title="Introduction to Playwright (TestAutomationU, Dec 2026 · ID: 328b777d)">View Certificate</button>
-              <a href="https://testautomationu.com" target="_blank" rel="noopener noreferrer">TestAutomationU →</a>
+              <button class="btn btn-primary btn-sm" type="button" data-cert-img="assets/certs/tau-intro-playwright.jpg" data-cert-title="Introduction to Playwright (TestAutomationU, Dec 2026 · ID: 328b777d)">View Certificate</button>
             </div>
           </article>
 
-          <article class="cert-card has-thumb">
-            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/tau-service-apis.jpg" data-cert-title="Exploring Service APIs through Test Automation (TestAutomationU, Dec 2026 · ID: 6641c892)" aria-label="Preview Exploring Service APIs certificate image">
+          <article class="doodle-card cert-card">
+            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/tau-service-apis.jpg" data-cert-title="Exploring Service APIs through Test Automation (TestAutomationU, Dec 2026 · ID: 6641c892)" aria-label="Preview Exploring Service APIs certificate">
               <img src="assets/certs/tau-service-apis.jpg" alt="TestAutomationU Exploring Service APIs Certificate" loading="lazy" />
             </button>
-            <span class="cert-issuer">TestAutomationU (Applitools)</span>
+            <span class="cert-issuer">TestAutomationU</span>
             <h3>Exploring Service APIs through Test Automation</h3>
-            <p class="cert-meta">Completed Dec 2026 · ID: 6641c892</p>
+            <p class="cert-meta">Dec 2026 · ID: 6641c892</p>
             <div class="cert-actions">
-              <button class="cert-view-btn" type="button" data-cert-img="assets/certs/tau-service-apis.jpg" data-cert-title="Exploring Service APIs through Test Automation (TestAutomationU, Dec 2026 · ID: 6641c892)">View Certificate</button>
-              <a href="https://testautomationu.com" target="_blank" rel="noopener noreferrer">TestAutomationU →</a>
+              <button class="btn btn-primary btn-sm" type="button" data-cert-img="assets/certs/tau-service-apis.jpg" data-cert-title="Exploring Service APIs through Test Automation (TestAutomationU, Dec 2026 · ID: 6641c892)">View Certificate</button>
             </div>
           </article>
 
-          <article class="cert-card has-thumb">
-            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/tau-visual-testing.jpg" data-cert-title="Advanced Visual Testing Techniques (TestAutomationU, Dec 2026 · ID: 56e86d06)" aria-label="Preview Advanced Visual Testing certificate image">
+          <article class="doodle-card cert-card">
+            <button class="cert-thumb-btn" type="button" data-cert-img="assets/certs/tau-visual-testing.jpg" data-cert-title="Advanced Visual Testing Techniques (TestAutomationU, Dec 2026 · ID: 56e86d06)" aria-label="Preview Advanced Visual Testing certificate">
               <img src="assets/certs/tau-visual-testing.jpg" alt="TestAutomationU Advanced Visual Testing Certificate" loading="lazy" />
             </button>
-            <span class="cert-issuer">TestAutomationU (Applitools)</span>
+            <span class="cert-issuer">TestAutomationU</span>
             <h3>Advanced Visual Testing Techniques</h3>
-            <p class="cert-meta">Completed Dec 2026 · ID: 56e86d06</p>
+            <p class="cert-meta">Dec 2026 · ID: 56e86d06</p>
             <div class="cert-actions">
-              <button class="cert-view-btn" type="button" data-cert-img="assets/certs/tau-visual-testing.jpg" data-cert-title="Advanced Visual Testing Techniques (TestAutomationU, Dec 2026 · ID: 56e86d06)">View Certificate</button>
-              <a href="https://testautomationu.com" target="_blank" rel="noopener noreferrer">TestAutomationU →</a>
+              <button class="btn btn-primary btn-sm" type="button" data-cert-img="assets/certs/tau-visual-testing.jpg" data-cert-title="Advanced Visual Testing Techniques (TestAutomationU, Dec 2026 · ID: 56e86d06)">View Certificate</button>
             </div>
           </article>
 
-          <article class="cert-card">
+          <article class="doodle-card cert-card">
             <span class="cert-issuer">Genie Technologies</span>
             <h3>Java &amp; Selenium Training</h3>
             <p class="cert-meta">Issued Aug 2024</p>
           </article>
 
-          <article class="cert-card">
+          <article class="doodle-card cert-card">
             <span class="cert-issuer">Tata Consultancy Services</span>
             <h3>TCS CODEVITA</h3>
             <p class="cert-meta">Issued Mar 2024</p>
           </article>
 
-          <article class="cert-card">
+          <article class="doodle-card cert-card">
             <span class="cert-issuer">GUVI</span>
             <h3>Python Full Stack Development</h3>
             <p class="cert-meta">Issued Aug 2023</p>
           </article>
 
-          <article class="cert-card">
+          <article class="doodle-card cert-card">
             <span class="cert-issuer">Gateway Software Solutions</span>
             <h3>NoSQL Workshop</h3>
             <p class="cert-meta">Issued Mar 2023</p>
@@ -1404,57 +644,144 @@ WHERE t.ticket_id = :created_ticket_id
       </div>
     </section>
 
-    <!-- Resume & Contact Section -->
-    <section class="section" id="contact">
-      <div class="container contact-box">
+    <!-- Resume Download Section -->
+    <section class="band band-alt" id="resume">
+      <div class="container resume-grid">
         <div>
-          <p class="section-tag">RESUME &amp; CONTACT</p>
-          <h2>Hiring for Software Test Engineer or SDET?</h2>
-          <p class="contact-sub">
-            <strong>1.3+ years</strong> QA experience · <strong>2+ years</strong> overall technical experience · Available in <strong>15 days or less</strong> for <strong>Coimbatore, Chennai, Bengaluru, and Remote</strong>.
-          </p>
-          <div class="resume-cta-wrap">
-            <a class="btn btn-primary" href="assets/Mohan_Nagaraj_Resume.pdf" download="Mohan_Nagaraj_SDET_Resume.pdf">Download Resume PDF</a>
-          </div>
+          <span class="section-eyebrow">get the pdf</span>
+          <h2 class="section-title underline-doodle">Resume Download</h2>
+          <p>Download my latest 1-page, ATS-optimized Software Test Engineer resume in PDF format.</p>
+          <ul class="resume-checklist">
+            <li><span class="check-pill" aria-hidden="true">✓</span> Full QA, Automation &amp; AI Testing Experience</li>
+            <li><span class="check-pill" aria-hidden="true">✓</span> Selenium, Playwright, REST Assured, JMeter &amp; Burp Suite</li>
+            <li><span class="check-pill" aria-hidden="true">✓</span> 200+ Test Scripts &amp; 500+ JMeter Concurrent Users</li>
+            <li><span class="check-pill" aria-hidden="true">✓</span> Education, Projects &amp; Verified Certifications</li>
+          </ul>
+          <a class="btn btn-primary" href="assets/Mohan_Software_Test_Engineer_Resume.pdf" download="Mohan_Software_Test_Engineer_Resume.pdf">Download Resume</a>
         </div>
 
-        <div class="contact-actions">
-          <div class="copy-row">
-            <a class="contact-link" href="mailto:mohannagaraj2002@gmail.com">mohannagaraj2002@gmail.com</a>
-            <button class="copy-btn" type="button" data-copy="mohannagaraj2002@gmail.com">Copy Email</button>
+        <div>
+          <div class="resume-doc-card" aria-hidden="true">
+            <div class="resume-doc-header">
+              <span class="resume-doc-title">RESUME</span>
+              <span class="resume-doc-badge">PDF · 1 PAGE</span>
+            </div>
+            <div class="doc-line med"></div>
+            <div class="doc-line short"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line med"></div>
+            <div class="doc-line"></div>
+            <div class="doc-line short"></div>
+            <div class="doc-line med"></div>
           </div>
-          <div class="copy-row">
-            <a class="contact-link" href="tel:+916383046776">+91 63830 46776</a>
-            <button class="copy-btn" type="button" data-copy="+91 63830 46776">Copy Phone</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Me Section -->
+    <section class="band" id="contact">
+      <div class="container">
+        <span class="section-eyebrow">say hello</span>
+        <h2 class="section-title underline-doodle">Contact Me</h2>
+
+        <div class="contact-grid">
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">☎</span>
+              <div class="contact-item-meta">
+                <span class="contact-k">Phone</span>
+                <a class="contact-v" href="tel:+916383046776">(+91) 63830 46776</a>
+              </div>
+              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="+91 63830 46776">Copy</button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <div class="contact-item-meta">
+                <span class="contact-k">Email</span>
+                <a class="contact-v" href="mailto:mohannagaraj2002@gmail.com">mohannagaraj2002@gmail.com</a>
+              </div>
+              <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="mohannagaraj2002@gmail.com">Copy Email</button>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📍</span>
+              <div class="contact-item-meta">
+                <span class="contact-k">Location</span>
+                <span class="contact-v">Tiruppur, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <p class="form-status" id="copyToast" role="status" aria-live="polite"></p>
           </div>
-          <div class="social-row">
-            <a class="btn btn-secondary" href="https://www.linkedin.com/in/mohan-nagaraj-qa/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-            <a class="btn btn-secondary" href="https://github.com/Mohannagaraj17" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-          </div>
-          <p class="copy-toast" id="copyToast" role="status" aria-live="polite"></p>
+
+          <form class="doodle-card contact-form-card" id="contactForm">
+            <div class="form-grid">
+              <input class="form-input" type="text" name="name" id="contactName" placeholder="Your Name" aria-label="Your Name" required />
+              <input class="form-input" type="email" name="email" id="contactEmail" placeholder="Your Email" aria-label="Your Email" required />
+              <input class="form-input" type="text" name="subject" id="contactSubject" placeholder="Subject" aria-label="Subject" required />
+              <textarea class="form-input" name="message" id="contactMessage" placeholder="Your Message" aria-label="Your Message" required></textarea>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <p class="form-status" id="contactFormStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Certificate Lightbox Modal -->
-  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
-    <div class="cert-modal-backdrop" data-close-modal="true"></div>
-    <div class="cert-modal-dialog">
-      <div class="cert-modal-head">
-        <h3 id="certModalTitle">Certificate Preview</h3>
-        <button class="cert-modal-close" id="certModalClose" type="button" aria-label="Close certificate preview">✕</button>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Mohan. All Rights Reserved.</p>
+      <div class="footer-right">
+        <a class="icon-circle-btn" href="https://www.linkedin.com/in/mohan-nagaraj-qa/" target="_blank" rel="noopener noreferrer" aria-label="Footer LinkedIn">in</a>
+        <a class="icon-circle-btn" href="https://github.com/Mohannagaraj17" target="_blank" rel="noopener noreferrer" aria-label="Footer GitHub">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+        </a>
+        <a class="icon-circle-btn" href="https://wa.me/916383046776" target="_blank" rel="noopener noreferrer" aria-label="Footer WhatsApp">WA</a>
+        <a class="icon-circle-btn" href="mailto:mohannagaraj2002@gmail.com" aria-label="Footer Email">✉</a>
+        <a class="icon-circle-btn back-top-btn" href="#home" aria-label="Back to top">↑</a>
       </div>
-      <img id="certModalImg" src="" alt="" />
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-shell" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-backdrop" data-close-project-modal="true"></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-head">
+        <div>
+          <h3 id="projectModalTitle">Project Details</h3>
+          <p class="project-meta" id="projectModalDate"></p>
+        </div>
+        <button class="modal-close" id="projectModalClose" type="button" aria-label="Close project details">✕</button>
+      </div>
+      <p class="modal-section-label">Overview</p>
+      <p id="projectModalOverview"></p>
+      <p class="modal-section-label">My Role &amp; Approach</p>
+      <p id="projectModalRole"></p>
+      <p class="modal-section-label">Key QA Scenarios &amp; Impact</p>
+      <ul class="modal-list" id="projectModalScenarios"></ul>
+      <p class="modal-section-label">Tech Stack</p>
+      <div class="chip-list" id="projectModalTech"></div>
+      <div class="project-actions" style="margin-top: 1.15rem;">
+        <a class="btn btn-primary btn-sm" id="projectModalLink" href="#projects">Open Link</a>
+      </div>
     </div>
   </div>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 Mohan Nagaraj · Software Test Engineer &amp; SDET</p>
-      <p class="mono-muted">Built with HTML/CSS/JS · Verified with Playwright &amp; node:test</p>
+  <!-- Certificate Preview Modal -->
+  <div class="modal-shell" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
+    <div class="modal-backdrop" data-close-cert-modal="true"></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-head">
+        <h3 id="certModalTitle">Certificate Preview</h3>
+        <button class="modal-close" id="certModalClose" type="button" aria-label="Close certificate preview">✕</button>
+      </div>
+      <img class="cert-modal-img" id="certModalImg" src="" alt="" />
     </div>
-  </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>

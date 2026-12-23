@@ -1,6 +1,6 @@
-# Mohan Nagaraj — QA Automation & SDET Portfolio
+# Mohan — Software Test Engineer Portfolio
 
-A fast, zero-build dark-mode portfolio website for **Mohan Nagaraj** (Software Test Engineer / SDET), tested with **Node.js `node:test`** and **Playwright E2E** and ready for **GitHub Pages**.
+A responsive, zero-build neo-brutalist portfolio website for **Mohan** (Software Test Engineer / QA Automation Engineer) with light & dark mode, interactive project & certificate modals, Node.js `node:test` unit tests, and Playwright E2E tests.
 
 ## Local Preview
 ```powershell
@@ -19,8 +19,3 @@ npm.cmd install
 npx.cmd playwright install chromium
 npm.cmd run test:e2e
 ```
-
-## Deploy Free on GitHub Pages
-1. Push this folder to a GitHub repository (e.g. `https://github.com/Mohannagaraj17/mohan-qa-portfolio`).
-2. In GitHub **Settings → Pages**, set **Source** to **GitHub Actions**.
-3. On every push to `main`, `.github/workflows/ci-pages.yml` runs the unit + Playwright E2E tests and publishes the site live.
